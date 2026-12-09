@@ -15,6 +15,8 @@ h1,h2,h3,p{margin:0}h1{font-family:Georgia,serif;font-size:clamp(2.85rem,6.6vw,5
 .button{display:inline-flex;align-items:center;gap:12px;background:var(--gold);color:#172d2c;border-radius:10px;padding:12px 17px;text-decoration:none;font-weight:800;margin-top:27px}.button:hover{background:#ffecbc}.note{color:var(--muted);font-size:.83rem;margin-top:9px}.art{width:100%;height:100%;display:block;object-fit:cover;min-height:320px}
 .other{padding:48px 0 36px}h2{font-family:Georgia,serif;font-size:clamp(1.65rem,4vw,2.3rem);margin-bottom:18px}.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}.card{border:1px solid #573e31;background:#352b29;border-radius:18px;padding:23px 24px;min-width:0}.card:last-child{background:#263044;border-color:#48566d}.card .tag{margin-bottom:5px}.card:last-child .tag{color:#c4d6ff}h3{font-size:1.45rem;line-height:1.2}.card p:not(.tag){color:#e5dfd9;margin-top:8px}.card a{display:inline-block;margin-top:15px;font-weight:700}.foot{border-top:1px solid #436061;color:var(--muted);font-size:.92rem}
 @media(max-width:720px){.hero,.cards{grid-template-columns:1fr}.art{height:auto;min-height:0;aspect-ratio:1.42}.wrap{width:calc(100% - 28px)}.top,.foot{padding:18px 0}.other{padding-top:32px}}
+.media{margin:18px 0 0;min-width:0}.media video{width:100%;aspect-ratio:16/9;object-fit:contain;display:block;background:#101819;border-radius:12px}.media figcaption{font-size:.77rem;margin-top:8px;color:#d7dfd9}.hero .media{margin:0;padding:24px;min-width:0;display:grid;place-items:center;align-content:center;gap:4px;background:radial-gradient(ellipse at 55% 40%,#4c7f73,#1e4c4a 55%,#183638)}.hero .media video{width:min(100%,274px);aspect-ratio:9/16;border-radius:15px;box-shadow:0 12px 35px #0e2929}.hero .media figcaption{text-align:center}.card .media video{aspect-ratio:16/9}.card .media.purerecord video{background:#12151d}
+@media(max-width:720px){.hero .media{padding:18px}.hero .media video{width:min(100%,230px)}}
 </style>
 </head>
 <body>
@@ -28,36 +30,13 @@ h1,h2,h3,p{margin:0}h1{font-family:Georgia,serif;font-size:clamp(2.85rem,6.6vw,5
 <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSd2jwlXVylg1mB7dL7ItS-7tuAp1d6KdngBnQdOkUZv2yv_Gg/viewform">Zum Android-Playtest <span aria-hidden="true">↗</span></a>
 <p class="note">Kostenlos für den geschlossenen Test anmelden.</p>
 </div>
-<svg class="art" viewBox="0 0 600 474" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration einer orangefarbenen Katze, die aus einem Papierboot angelt" xmlns="http://www.w3.org/2000/svg">
-<defs><linearGradient id="sky" x2="0%" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#335e5e"/><stop offset="1" stop-color="#82b3a5"/></linearGradient><linearGradient id="sea" x2="0%" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#3d8684"/><stop offset="1" stop-color="#184d59"/></linearGradient><pattern id="paper" width="17" height="19" patternUnits="userSpaceOnUse"><circle cx="1" cy="3" r=".65" fill="#fff5dd" opacity=".21"/><circle cx="10" cy="13" r=".6" fill="#102f39" opacity=".25"/></pattern></defs>
-<path fill="url(#sky)" d="M0 0h600v474H0z"/>
-<circle cx="435" cy="122" r="65" fill="#ffda91"/>
-<path d="M0 221Q54 169 116 200T226 225Q309 208 392 217Q500 176 600 204V258H0Z" fill="#39756f"/>
-<path d="M0 243Q76 217 151 235T300 240t150-9t150 6V474H0Z" fill="url(#sea)"/>
-<g fill="none" stroke="#adcec0" stroke-linecap="round" opacity=".57"><path d="M28 70h56m-43 11h64M477 60h52m-33 10h75M172 116h54m-37 12h72" stroke-width="2"/><path d="M35 275q40-11 83 0m-68 20q46-11 93 0m336-38q40-9 68 0M16 343q55-15 101 0m322 21q55-13 114 0m-316 65q64-11 107 0m116-106q35-9 69 0" stroke-width="3"/></g>
-<ellipse cx="273" cy="319" rx="162" ry="19" fill="#143c47" opacity=".38"/>
-<path d="M189 274q-43-15-44 11q-1 16 26 15" fill="none" stroke="#de8f4e" stroke-width="12" stroke-linecap="round"/>
-<path d="M201 280q-3-50 38-54q43-1 48 52" fill="#da8b4e" stroke="#593729" stroke-width="4"/>
-<path d="M196 205l2-48 38 24q16-2 29 1l34-24-2 54q-1 40-48 43q-46-1-53-33z" fill="#f3a75c" stroke="#593729" stroke-width="4" stroke-linejoin="round"/>
-<path d="M205 170l19 13-16 7zM287 171l-19 13 18 7z" fill="#f0c3ab"/>
-<path d="M241 184l4 15m10-15-1 15" stroke="#b65c39" stroke-width="4" stroke-linecap="round"/>
-<path d="M213 220q18-1 35 6q14-7 32-6q-8 26-31 27q-27-1-36-27" fill="#fee2b6"/>
-<path d="M217 210q6-7 12 0m29 0q6-7 12 0m-27 11l5 4 5-4m-5 4v5m-8 0q4 5 8 0q4 5 8 0" fill="none" stroke="#4d362a" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M282 270q42-62 111-79" fill="none" stroke="#644533" stroke-width="6" stroke-linecap="round"/>
-<path d="M393 191q38 15 37 108v24" fill="none" stroke="#f8eaca" stroke-width="1.7"/>
-<ellipse cx="430" cy="326" rx="6" ry="10" fill="#f5ab77"/><path d="M415 335q17 5 31 0" fill="none" stroke="#bde3cd" stroke-width="2"/>
-<path d="M119 253l84 18 56-10 45 14 112-29-49 57-117 21-88-25Z" fill="#f7e3bc" stroke="#8b6a4c" stroke-width="3" stroke-linejoin="round"/>
-<path d="M119 253l133 42 164-49-49 57-117 21-88-25Z" fill="#e1ba86" stroke="#8b6a4c" stroke-width="3" stroke-linejoin="round"/>
-<path d="M119 253l133 42-2 29-88-25Z" fill="#fff0ca"/><path d="M252 295l53-20 62 28-117 21z" fill="#d3a674"/><path d="M119 253l133 42 164-49" fill="none" stroke="#fff1d2" stroke-width="3" stroke-linecap="round"/>
-<path d="M336 382q23-23 48-5l13-14 3 26-16-8q-28 18-48 1m-181 6q-16-14-35-2l-10-10-1 18 12-6q20 13 34 0" fill="#8cc0ae" opacity=".7"/>
-<path fill="url(#paper)" d="M0 0h600v474H0z"/>
-</svg>
+<figure class="media katzenhai"><video controls playsinline preload="none" poster="media/katzenhai.webp" aria-label="Katzenhai · Winter-Trailer (Englisch)"><source src="media/katzenhai.mp4" type="video/mp4"> <a href="media/katzenhai.mp4">Katzenhai · Winter-Trailer (Englisch) öffnen</a></video><figcaption>Katzenhai · Winter-Trailer (Englisch)</figcaption></figure>
 </section>
 <section class="other" id="projekte" aria-labelledby="mehr-title">
 <h2 id="mehr-title">Auch von MK Forge Games</h2>
 <div class="cards">
-<article class="card"><p class="tag">Android · Actionspiel</p><h3>Drone Harvest</h3><p>Erkunde fremde Welten, bau deine Drohnen aus und bring deine Beute in Sicherheit.</p><a href="https://docs.google.com/forms/d/e/1FAIpQLSdViAo1v-JYcnvOv79tnSUdqWfLUUAE7t8YLVhNkHV1LjWRew/viewform">Zur Testanmeldung <span aria-hidden="true">↗</span></a></article>
-<article class="card"><p class="tag">Android · Bildschirmaufnahme</p><h3>PureRecord</h3><p>Nimm deinen Bildschirm auf und schneide deine Clips direkt auf dem Handy. Ohne Werbung und ohne Abo.</p><a href="https://play.google.com/store/apps/details?id=de.purerecord.app">Auf Google Play <span aria-hidden="true">↗</span></a></article>
+<article class="card"><p class="tag">Android · Actionspiel</p><h3>Drone Harvest</h3><p>Erkunde fremde Welten, bau deine Drohnen aus und bring deine Beute in Sicherheit.</p><figure class="media drone-harvest"><video controls playsinline preload="none" poster="media/drone-harvest.webp" aria-label="Drone Harvest · Gameplay-Trailer"><source src="media/drone-harvest.mp4" type="video/mp4"> <a href="media/drone-harvest.mp4">Drone Harvest · Gameplay-Trailer öffnen</a></video><figcaption>Drone Harvest · Gameplay-Trailer</figcaption></figure><a href="https://docs.google.com/forms/d/e/1FAIpQLSdViAo1v-JYcnvOv79tnSUdqWfLUUAE7t8YLVhNkHV1LjWRew/viewform">Zur Testanmeldung <span aria-hidden="true">↗</span></a></article>
+<article class="card"><p class="tag">Android · Bildschirmaufnahme</p><h3>PureRecord</h3><p>Nimm deinen Bildschirm auf und schneide deine Clips direkt auf dem Handy. Ohne Werbung und ohne Abo.</p><figure class="media purerecord"><video controls playsinline preload="none" poster="media/purerecord.webp" aria-label="PureRecord · Editor-Demo (Englisch)"><source src="media/purerecord.mp4" type="video/mp4"> <a href="media/purerecord.mp4">PureRecord · Editor-Demo (Englisch) öffnen</a></video><figcaption>PureRecord · Editor-Demo (Englisch)</figcaption></figure><a href="https://play.google.com/store/apps/details?id=de.purerecord.app">Auf Google Play <span aria-hidden="true">↗</span></a></article>
 </div></section>
 </main>
 <footer class="wrap foot"><span>MK Forge Games</span><a href="https://stackitvinfo-creator.github.io/katzenhai-datenschutz/">Katzenhai-Datenschutzerklärung</a></footer>
