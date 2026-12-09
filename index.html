@@ -3,21 +3,62 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MK Forge Games | Katzenhai</title>
-<meta name="description" content="Die Entwicklerseite von MK Forge Games für Katzenhai.">
+<meta name="description" content="MK Forge Games: Katzenhai, Drone Harvest und PureRecord. Entdecke meine Android-Spiele und Apps.">
+<meta name="theme-color" content="#122a2c">
+<title>MK Forge Games · Spiele &amp; Apps</title>
 <style>
-:root{color-scheme:light dark;font:100%/1.6 system-ui,sans-serif;background:#f6f1e4;color:#142e34}
-body{margin:0}main{max-width:38rem;margin:10vh auto;padding:0 1.5rem 3rem}
-header{border-top:.25rem solid #317d7d;padding-top:1rem}
-.brand{font-weight:750;color:#246565;letter-spacing:.04em}
-h1{font-size:clamp(2.5rem,9vw,4.5rem);line-height:1.04;margin:.4rem 0 1rem}
-p{font-size:1.12rem}a{color:#145c63;text-underline-offset:.2em}
-footer{margin-top:2rem;padding-top:1rem;border-top:1px solid #6f8584}
-@media(prefers-color-scheme:dark){:root{background:#102629;color:#f5edda}.brand,a{color:#95d8cd}}
+:root{color-scheme:dark;--bg:#122a2c;--text:#f7efdb;--muted:#bad2cb;--gold:#ffda8b;font-family:system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+*{box-sizing:border-box}body{margin:0}a{color:inherit;text-underline-offset:.25em}a:focus-visible{outline:3px solid #fff;outline-offset:5px}.wrap{width:min(1120px,calc(100% - 48px));margin-inline:auto}
+.top,.foot{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:24px 0}.brand{font-weight:850;display:flex;align-items:center;gap:12px}.mark{background:var(--gold);color:#182a2b;border-radius:9px;display:grid;place-items:center;width:34px;height:34px;font-size:.73rem;letter-spacing:-.02em}nav a,.foot a{color:var(--muted);font-size:.92rem}
+.hero{background:#1b3c3e;border:1px solid #436061;border-radius:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);overflow:hidden}.copy{padding:clamp(28px,5.4vw,70px);align-self:center}.tag{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:#ffda8b;margin:0 0 16px}
+h1,h2,h3,p{margin:0}h1{font-family:Georgia,serif;font-size:clamp(2.85rem,6.6vw,5.75rem);letter-spacing:-.075em;line-height:.98;font-weight:700;margin-left:-.04em} .intro{font-size:clamp(1.05rem,2.2vw,1.3rem);margin-top:20px;max-width:31ch;color:#e1eee6}
+.button{display:inline-flex;align-items:center;gap:12px;background:var(--gold);color:#172d2c;border-radius:10px;padding:12px 17px;text-decoration:none;font-weight:800;margin-top:27px}.button:hover{background:#ffecbc}.note{color:var(--muted);font-size:.83rem;margin-top:9px}.art{width:100%;height:100%;display:block;object-fit:cover;min-height:320px}
+.other{padding:48px 0 36px}h2{font-family:Georgia,serif;font-size:clamp(1.65rem,4vw,2.3rem);margin-bottom:18px}.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}.card{border:1px solid #573e31;background:#352b29;border-radius:18px;padding:23px 24px;min-width:0}.card:last-child{background:#263044;border-color:#48566d}.card .tag{margin-bottom:5px}.card:last-child .tag{color:#c4d6ff}h3{font-size:1.45rem;line-height:1.2}.card p:not(.tag){color:#e5dfd9;margin-top:8px}.card a{display:inline-block;margin-top:15px;font-weight:700}.foot{border-top:1px solid #436061;color:var(--muted);font-size:.92rem}
+@media(max-width:720px){.hero,.cards{grid-template-columns:1fr}.art{height:auto;min-height:0;aspect-ratio:1.42}.wrap{width:calc(100% - 28px)}.top,.foot{padding:18px 0}.other{padding-top:32px}}
 </style>
 </head>
-<body><main>
-<header><div class="brand">MK Forge Games</div><h1>Katzenhai</h1></header>
-<p>Ein gemütliches Angelspiel für Android. Steig mit deiner Katze ins Papierboot und entdecke, was unter der Wasseroberfläche lebt.</p>
-<footer><a href="https://stackitvinfo-creator.github.io/katzenhai-datenschutz/">Datenschutzerklärung für Katzenhai</a></footer>
-</main></body></html>
+<body>
+<header class="wrap top"><span class="brand"><span class="mark" aria-hidden="true">MK</span> MK Forge Games</span><nav aria-label="Studio"><a href="#projekte">Spiele &amp; Apps</a></nav></header>
+<main class="wrap">
+<section class="hero" aria-labelledby="katzenhai-title">
+<div class="copy">
+<p class="tag">Android · Gemütliches Angelspiel</p>
+<h1 id="katzenhai-title">Katzenhai</h1>
+<p class="intro">Eine Katze, ein Papierboot und ein Meer voller Fische. Wirf die Angel aus und entdecke, was unter der Oberfläche lebt.</p>
+<a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSd2jwlXVylg1mB7dL7ItS-7tuAp1d6KdngBnQdOkUZv2yv_Gg/viewform">Zum Android-Playtest <span aria-hidden="true">↗</span></a>
+<p class="note">Kostenlos für den geschlossenen Test anmelden.</p>
+</div>
+<svg class="art" viewBox="0 0 600 474" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration einer orangefarbenen Katze, die aus einem Papierboot angelt" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="sky" x2="0%" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#335e5e"/><stop offset="1" stop-color="#82b3a5"/></linearGradient><linearGradient id="sea" x2="0%" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#3d8684"/><stop offset="1" stop-color="#184d59"/></linearGradient><pattern id="paper" width="17" height="19" patternUnits="userSpaceOnUse"><circle cx="1" cy="3" r=".65" fill="#fff5dd" opacity=".21"/><circle cx="10" cy="13" r=".6" fill="#102f39" opacity=".25"/></pattern></defs>
+<path fill="url(#sky)" d="M0 0h600v474H0z"/>
+<circle cx="435" cy="122" r="65" fill="#ffda91"/>
+<path d="M0 221Q54 169 116 200T226 225Q309 208 392 217Q500 176 600 204V258H0Z" fill="#39756f"/>
+<path d="M0 243Q76 217 151 235T300 240t150-9t150 6V474H0Z" fill="url(#sea)"/>
+<g fill="none" stroke="#adcec0" stroke-linecap="round" opacity=".57"><path d="M28 70h56m-43 11h64M477 60h52m-33 10h75M172 116h54m-37 12h72" stroke-width="2"/><path d="M35 275q40-11 83 0m-68 20q46-11 93 0m336-38q40-9 68 0M16 343q55-15 101 0m322 21q55-13 114 0m-316 65q64-11 107 0m116-106q35-9 69 0" stroke-width="3"/></g>
+<ellipse cx="273" cy="319" rx="162" ry="19" fill="#143c47" opacity=".38"/>
+<path d="M189 274q-43-15-44 11q-1 16 26 15" fill="none" stroke="#de8f4e" stroke-width="12" stroke-linecap="round"/>
+<path d="M201 280q-3-50 38-54q43-1 48 52" fill="#da8b4e" stroke="#593729" stroke-width="4"/>
+<path d="M196 205l2-48 38 24q16-2 29 1l34-24-2 54q-1 40-48 43q-46-1-53-33z" fill="#f3a75c" stroke="#593729" stroke-width="4" stroke-linejoin="round"/>
+<path d="M205 170l19 13-16 7zM287 171l-19 13 18 7z" fill="#f0c3ab"/>
+<path d="M241 184l4 15m10-15-1 15" stroke="#b65c39" stroke-width="4" stroke-linecap="round"/>
+<path d="M213 220q18-1 35 6q14-7 32-6q-8 26-31 27q-27-1-36-27" fill="#fee2b6"/>
+<path d="M217 210q6-7 12 0m29 0q6-7 12 0m-27 11l5 4 5-4m-5 4v5m-8 0q4 5 8 0q4 5 8 0" fill="none" stroke="#4d362a" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M282 270q42-62 111-79" fill="none" stroke="#644533" stroke-width="6" stroke-linecap="round"/>
+<path d="M393 191q38 15 37 108v24" fill="none" stroke="#f8eaca" stroke-width="1.7"/>
+<ellipse cx="430" cy="326" rx="6" ry="10" fill="#f5ab77"/><path d="M415 335q17 5 31 0" fill="none" stroke="#bde3cd" stroke-width="2"/>
+<path d="M119 253l84 18 56-10 45 14 112-29-49 57-117 21-88-25Z" fill="#f7e3bc" stroke="#8b6a4c" stroke-width="3" stroke-linejoin="round"/>
+<path d="M119 253l133 42 164-49-49 57-117 21-88-25Z" fill="#e1ba86" stroke="#8b6a4c" stroke-width="3" stroke-linejoin="round"/>
+<path d="M119 253l133 42-2 29-88-25Z" fill="#fff0ca"/><path d="M252 295l53-20 62 28-117 21z" fill="#d3a674"/><path d="M119 253l133 42 164-49" fill="none" stroke="#fff1d2" stroke-width="3" stroke-linecap="round"/>
+<path d="M336 382q23-23 48-5l13-14 3 26-16-8q-28 18-48 1m-181 6q-16-14-35-2l-10-10-1 18 12-6q20 13 34 0" fill="#8cc0ae" opacity=".7"/>
+<path fill="url(#paper)" d="M0 0h600v474H0z"/>
+</svg>
+</section>
+<section class="other" id="projekte" aria-labelledby="mehr-title">
+<h2 id="mehr-title">Auch von MK Forge Games</h2>
+<div class="cards">
+<article class="card"><p class="tag">Android · Actionspiel</p><h3>Drone Harvest</h3><p>Erkunde fremde Welten, bau deine Drohnen aus und bring deine Beute in Sicherheit.</p><a href="https://docs.google.com/forms/d/e/1FAIpQLSdViAo1v-JYcnvOv79tnSUdqWfLUUAE7t8YLVhNkHV1LjWRew/viewform">Zur Testanmeldung <span aria-hidden="true">↗</span></a></article>
+<article class="card"><p class="tag">Android · Bildschirmaufnahme</p><h3>PureRecord</h3><p>Nimm deinen Bildschirm auf und schneide deine Clips direkt auf dem Handy. Ohne Werbung und ohne Abo.</p><a href="https://play.google.com/store/apps/details?id=de.purerecord.app">Auf Google Play <span aria-hidden="true">↗</span></a></article>
+</div></section>
+</main>
+<footer class="wrap foot"><span>MK Forge Games</span><a href="https://stackitvinfo-creator.github.io/katzenhai-datenschutz/">Katzenhai-Datenschutzerklärung</a></footer>
+</body></html>
