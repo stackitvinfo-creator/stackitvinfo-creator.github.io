@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Katzenhai · Deep Dive</title>
+  <link rel="stylesheet" href="dive.css">
+  <script defer src="../releases.js"></script>
+  <script defer src="dive.js"></script>
+</head>
+<body>
+  <main id="game" data-state="intro">
+    <canvas id="ocean" tabindex="-1" aria-label="Katzenhai · Deep Dive" aria-describedby="hint"></canvas>
+    <div id="hud" hidden>
+      <div id="hearts"></div>
+      <div id="depth">0 m</div>
+      <div id="score"><img src="art/funke.webp" alt=""><span id="points">0</span></div>
+      <button id="pause" aria-label="Pause"></button>
+    </div>
+    <div id="overlay">
+      <h1><span>Katzenhai</span>Deep Dive</h1>
+      <div id="panel" aria-live="polite">
+        <img id="medal" alt="" hidden>
+        <h2 id="title"></h2>
+        <p id="hint"></p>
+        <a id="more" target="_blank" rel="noopener" hidden></a>
+        <button id="start" disabled><span aria-hidden="true">▶</span> <span id="action">…</span></button>
+      </div>
+    </div>
+    <noscript>Bitte aktiviere JavaScript, um Deep Dive zu spielen.</noscript>
+  </main>
+</body>
+</html>

@@ -1,0 +1,50 @@
+{
+  "title": "MK Forge Games | Indie Games &amp; Android Apps",
+  "nav": "Main navigation",
+  "projects": "Games &amp; Apps",
+  "press": "Studio updates",
+  "lang": "Language: English",
+  "privacy": "Privacy policy",
+  "close": "Close",
+  "back": "Back to top",
+  "test": "Join the playtest",
+  "store": "Get it on Google Play",
+  "video": "Watch trailer",
+  "studio": "I’m Marcel. I make Android games and apps after work.",
+  "news": [
+    {
+      "title": "Winter in Katzenhai",
+      "body": "Snow in the deep sea, a paper aquarium, and three new worlds in the sky.",
+      "link": "Post on X",
+      "watch": "Watch the winter clip"
+    },
+    {
+      "title": "The tutorial, before and after",
+      "body": "After the first playtest feedback, Nora now shows you what to do right where you need it.",
+      "link": "Post on X",
+      "watch": "Watch the comparison"
+    }
+  ],
+  "home": "Home",
+  "shortNews": "News",
+  "about": "Studio",
+  "all": "All",
+  "games": "Games",
+  "apps": "Apps",
+  "preview": "Try the app",
+  "play": "Play Deep Dive",
+  "focus": "Spotlight",
+  "gallery": "Screenshots",
+  "previous": "Previous",
+  "next": "Next",
+  "kh": "Guide Lampi through a paper ocean. Catch fish and see if you can reach 250 metres!",
+  "dh": "Collect Xenoplasma, upgrade your drones and get back to the shuttle in time.",
+  "pr": "From your first clip to the final cut. Explore recording and editing in the interactive preview.",
+  "khGenre": "Fishing adventure",
+  "prGenre": "Screen recorder &amp; editor",
+  "dhGenre": "Extraction shooter",
+  "browser": "Browser demo",
+  "editor": "Editor video",
+  "archive": "Archive",
+  "meta": "Play Katzenhai in your browser, discover Drone Harvest and try PureRecord. Indie games and Android apps from MK Forge Games."
+}

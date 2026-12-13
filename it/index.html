@@ -1,82 +1,206 @@
 <!doctype html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MK Forge Games | Giochi indie e app Android</title>
-<meta name="description" content="Guarda i trailer di Drone Harvest, Katzenhai e PureRecord e iscriviti ai playtest su Android.">
-<link rel="alternate" hreflang="de" href="https://stackitvinfo-creator.github.io/">
-<link rel="alternate" hreflang="en" href="https://stackitvinfo-creator.github.io/en/">
-<link rel="alternate" hreflang="fr" href="https://stackitvinfo-creator.github.io/fr/">
-<link rel="alternate" hreflang="it" href="https://stackitvinfo-creator.github.io/it/">
-<link rel="alternate" hreflang="pl" href="https://stackitvinfo-creator.github.io/pl/">
-<link rel="alternate" hreflang="ru" href="https://stackitvinfo-creator.github.io/ru/">
-<meta name="theme-color" content="#111111">
-<meta property="og:title" content="MK Forge Games">
-<meta property="og:description" content="Guarda i trailer di Drone Harvest, Katzenhai e PureRecord e iscriviti ai playtest su Android.">
-<meta property="og:image" content="https://stackitvinfo-creator.github.io/media/mk-forge-studio-hero.webp">
-<style>
-:root{color-scheme:dark;--black:#101010;--white:#f5f2eb;--dim:#b9b6b0;--accent:#ffad68;--line:#39342f;background:var(--black);color:var(--white);font:16px/1.6 system-ui,sans-serif}
-*,*::before,*::after{box-sizing:border-box}body{margin:0}img{display:block;max-width:100%}a{color:inherit;text-underline-offset:.25em}a:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:4px}h1,h2,h3,p{margin:0}.wrap{width:min(1170px,calc(100% - 72px));margin-inline:auto}
-.top,.footer{display:flex;align-items:center;justify-content:space-between;gap:18px}.top{min-height:74px}.logo{display:flex;align-items:center;width:120px;height:40px;overflow:hidden}.logo img{flex:none;width:155px;height:auto;max-width:none;margin-left:-18px}.nav,.footer-links{display:flex;align-items:center;flex-wrap:wrap;gap:22px}.nav a,.footer a{color:var(--dim);text-decoration:none;font-size:.88rem}.nav a:hover,.footer a:hover,.privacy:hover{color:#fff;text-decoration:underline}
-.masthead{position:relative;overflow:hidden;isolation:isolate;border-block:1px solid var(--line);background:#201712}.masthead::before,.masthead::after{content:"";position:absolute;inset:0;z-index:-1}.masthead::before{background:url(/media/mk-forge-studio-hero.webp) 58% 47%/cover no-repeat}.masthead::after{background:linear-gradient(90deg,#100d0cf5 0%,#120d0cdb 26%,#160f0c4d 62%,#1b100d00 100%),linear-gradient(0deg,#1211109c,transparent 58%)}.lead{min-height:445px;display:grid;align-content:center;padding-block:60px}.eyebrow{font-size:.74rem;letter-spacing:.13em;font-weight:800;text-transform:uppercase;color:var(--accent)}.eyebrow span{opacity:.7}.lead h1{font-size:clamp(3.2rem,8vw,7.1rem);line-height:.96;letter-spacing:-.08em;margin:.2em 0 .22em;max-width:12ch}.lead p:not(.eyebrow){color:#e1dbd2;font-size:clamp(1rem,2.4vw,1.22rem);max-width:37ch}.jump{display:inline-flex;align-items:center;gap:11px;width:max-content;color:var(--accent);font-weight:750;margin-top:24px;text-decoration:none}.jump:hover{text-decoration:underline}
-.shelf{padding:53px 0 62px}.heading{display:flex;align-items:baseline;gap:16px;justify-content:space-between;margin-bottom:19px;border-bottom:1px solid var(--line);padding-bottom:10px}.heading h2{font-size:clamp(1.65rem,4vw,2.6rem);letter-spacing:-.05em}.heading span{font-size:.75rem;letter-spacing:.12em;color:var(--dim);text-transform:uppercase}
-.project{--project:#ffb372;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);margin-top:19px;background:#1a1918;border:1px solid #34312c;border-radius:20px;overflow:hidden;scroll-margin-top:16px}.katzenhai{--project:#b8e3d8}.purerecord{--project:#ff9eab}.project .eyebrow{color:var(--project)}.visual{position:relative;min-width:0;background:#131313;min-height:240px;display:grid;align-items:center;isolation:isolate}.visual img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.purerecord .visual{background:radial-gradient(ellipse at 70% 65%,#40252c,#1c1620 80%)}.purerecord .visual img{object-fit:contain;scale:.98}.visual::after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,#0b0b0bd9);pointer-events:none}.play{z-index:1;align-self:end;justify-self:start;margin:15px 19px;display:inline-flex;gap:10px;align-items:center;background:#111e;color:#fff;padding:7px 13px 7px 8px;border:1px solid #ffffff42;border-radius:50px;text-decoration:none;font-size:.88rem;font-weight:700}.play:hover{background:#242222}.play span{display:grid;place-items:center;background:var(--project);color:#171310;font-size:.7rem;width:27px;height:27px;border-radius:50%}
-.project-copy{padding:clamp(23px,3.8vw,52px);align-self:center;min-width:0}.project h3{font-size:clamp(2rem,4.2vw,3.55rem);letter-spacing:-.06em;line-height:1.04;margin:7px 0 13px}.project p{color:#d0cbc3;max-width:42ch}.actions{display:flex;align-items:center;flex-wrap:wrap;gap:14px 19px;margin-top:22px}.primary{display:inline-flex;align-items:center;gap:8px;padding:9px 13px;border-radius:8px;background:var(--project);color:#1a1412;text-decoration:none;font-size:.88rem;font-weight:800}.primary:hover{filter:brightness(1.1)}.privacy{color:#d0cbc3;font-size:.81rem}.footer{border-top:1px solid var(--line);padding-block:22px 30px;color:var(--dim);font-size:.9rem}
-dialog{max-width:min(900px,calc(100% - 24px));width:100%;max-height:calc(100% - 24px);overflow:auto;background:#181818;border:1px solid #666;color:var(--white);padding:16px;border-radius:18px}dialog::backdrop{background:#000d}.dialog-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:12px}dialog h2{font-size:1rem}button{font:inherit;background:#302d2a;color:#fff;border:1px solid #555;padding:5px 10px;border-radius:7px;cursor:pointer}dialog video{display:block;width:100%;max-height:74vh;background:#050505;border-radius:10px}
-@media(max-width:750px){.wrap{width:calc(100% - 32px)}.top{min-height:65px}.lead{min-height:365px;padding-block:42px}.masthead::before{background-position:93% 45%;background-size:auto 108%}.masthead::after{background:linear-gradient(90deg,#110e0ef0,#15100ebf 49%,#18121056),linear-gradient(0deg,#121110e0,transparent 85%)}.shelf{padding-block:35px 44px}.project{grid-template-columns:1fr}.visual{min-height:0;aspect-ratio:16/9}.project-copy{padding:22px}.footer{align-items:flex-start}.footer-links{gap:12px}.nav{gap:12px}}
-@media(max-width:370px){.heading span{display:none}.nav a{font-size:.8rem}.project-copy{padding:18px}}
-.top .nav{margin-left:auto}.languages{display:flex;align-items:center;gap:2px;border:1px solid #49433e;border-radius:8px;padding:2px}.languages a{color:var(--dim);font-size:.77rem;line-height:1;text-decoration:none;padding:7px 8px;border-radius:5px;font-weight:750}.languages a[aria-current]{background:#3a2a20;color:var(--accent)}.languages a:hover{color:#fff}@media(max-width:370px){.top{gap:9px}.top .nav a{white-space:nowrap}.logo{width:107px}}
-.ingame{padding-top:24px}.gameframe{position:relative;isolation:isolate;overflow:hidden;border-radius:17px;border:1px solid var(--line);margin:0;min-height:190px;aspect-ratio:2.55;display:grid;align-items:end;background:#281a12}.gameframe img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.gameframe:after{content:"";position:absolute;inset:32% 0 0;background:linear-gradient(transparent,#0b0806da);pointer-events:none}.scenebar{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap;z-index:1;padding:clamp(12px,3vw,31px)}.scenebar strong{display:block;font-size:clamp(1.05rem,3vw,1.8rem);line-height:1.15;letter-spacing:-.03em}.scenebar .play{margin:0;white-space:nowrap;--project:#ffb372}.news{padding-bottom:54px}.newsgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.newsitem{background:#1b1917;border:1px solid var(--line);padding:17px;display:grid;grid-template-columns:minmax(90px,31%) minmax(0,1fr);gap:17px;border-radius:14px}.newsitem img{width:100%;aspect-ratio:3/4;object-fit:contain;background:#121212;border-radius:8px}.newsitem h3{line-height:1.15;margin:6px 0}.newsitem p:not(.eyebrow){font-size:.92rem;color:#d0cbc3}.newslinks{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px;font-size:.86rem}.newslinks a:first-child{color:var(--accent);font-weight:750}.language-menu{position:relative;z-index:2;flex:none}.language-menu summary{cursor:pointer;list-style:none;padding:6px 10px;border:1px solid #49433e;border-radius:8px;color:var(--accent);font-size:.83rem;font-weight:750}.language-menu summary::-webkit-details-marker{display:none}.language-menu summary:focus-visible{outline:2px solid #fff;outline-offset:4px}.language-menu ul{list-style:none;margin:5px 0 0;padding:4px;background:#1f1b18;border:1px solid #49433e;border-radius:9px;position:absolute;right:0;min-width:135px}.language-menu ul a{display:block;padding:6px 10px;font-size:.89rem;text-decoration:none;border-radius:5px}.language-menu ul a[aria-current],.language-menu ul a:hover{background:#3a2a20;color:var(--accent)}.shelf{padding-top:35px}.lead{min-height:385px}
-@media(max-width:750px){.lead{min-height:330px}.ingame{padding-top:14px}.gameframe{aspect-ratio:16/9}.newsgrid{grid-template-columns:1fr}.newsitem{gap:12px;padding:13px}}
-@media(max-width:425px){.top .nav a:first-child{display:none}}
-h1,h2,h3{overflow-wrap:anywhere}
-.masthead{background:#121110}.masthead::before{background-image:url(/media/mk-forge-studio-hero.webp);background-position:66% 52%;background-size:cover}.masthead::after{background:linear-gradient(90deg,#11100ff5,#11100f9c 43%,#11100f00 72%),linear-gradient(0deg,#11100f4d,transparent 58%)}
-.news>.heading{display:block;border:0;padding:0;margin:0 0 16px}.newsgrid{display:flex;flex-direction:column;gap:14px}.newsitem{display:block;padding:clamp(17px,3vw,27px);border:1px solid #39322a;border-radius:13px;background:#1a1816}.newsitem h3{margin:6px 0 9px;font-size:clamp(1.13rem,2.4vw,1.52rem)}.newsitem .newsbody>p:not(.eyebrow){max-width:65ch}.newslinks{margin-top:14px;align-items:center;gap:9px 16px}.newslinks a[data-trailer]{display:inline-flex;align-items:center;gap:7px;padding:7px 10px;background:#302219;color:#ffc18d;border-radius:6px;text-decoration:none}.newslinks a[data-trailer]:hover{background:#473021}.newslinks a[data-trailer]:before{content:"";width:0;height:0;border-left:7px solid currentColor;border-block:4px solid transparent}.newslinks a:not([data-trailer]){color:var(--dim)}.news{padding-bottom:50px}
-@media(max-width:750px){.masthead::before{background-position:76% 50%;background-size:cover}.masthead::after{background:linear-gradient(90deg,#11100ff0,#11100f9e 55%,#11100f18),linear-gradient(0deg,#11100f55,transparent 62%)}}
-.newsitem{display:grid;grid-template-columns:minmax(0,1fr) clamp(220px,29vw,320px);gap:clamp(16px,3vw,34px);align-items:center}.newsbody{min-width:0}.news-preview{position:relative;display:grid;place-items:center;isolation:isolate;overflow:hidden;aspect-ratio:16/9;border:1px solid #5b4534;border-radius:10px;background:#1a1511;color:#fff;text-decoration:none}.news-preview:before{content:"";position:absolute;inset:-10%;z-index:-1;background:var(--poster) center/cover no-repeat;opacity:.48;filter:blur(19px)}.newsitem .news-preview img{width:100%;height:100%;aspect-ratio:auto;min-width:0;min-height:0;max-height:100%;object-fit:contain;background:none;border-radius:0;position:absolute;inset:0}.news-preview:hover{border-color:var(--accent)}.preview-tag{position:absolute;right:9px;bottom:9px;display:inline-flex;align-items:center;gap:7px;padding:5px 9px;border-radius:7px;border:1px solid #ffffff42;background:#100c09e8;color:#fff;font-size:.81rem;font-weight:750}.preview-tag:before{content:"";width:0;height:0;border-left:7px solid var(--accent);border-block:4px solid transparent}
-@media(max-width:670px){.newsitem{grid-template-columns:minmax(0,1fr);gap:13px}.news-preview{width:100%;max-width:440px}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MK Forge Games | Giochi indie e app Android</title>
+  <meta name="description" content="Gioca a Katzenhai nel browser, scopri Drone Harvest e prova PureRecord. Giochi indie e app Android di MK Forge Games.">
+  <link rel="canonical" href="https://stackitvinfo-creator.github.io/it/">
+  <link rel="alternate" hreflang="de" href="https://stackitvinfo-creator.github.io/">
+  <link rel="alternate" hreflang="en" href="https://stackitvinfo-creator.github.io/en/">
+  <link rel="alternate" hreflang="fr" href="https://stackitvinfo-creator.github.io/fr/">
+  <link rel="alternate" hreflang="it" href="https://stackitvinfo-creator.github.io/it/">
+  <link rel="alternate" hreflang="pl" href="https://stackitvinfo-creator.github.io/pl/">
+  <link rel="alternate" hreflang="ru" href="https://stackitvinfo-creator.github.io/ru/">
+  <meta name="theme-color" content="#090e16">
+  <meta property="og:title" content="MK Forge Games">
+  <meta property="og:description" content="Gioca a Katzenhai nel browser, scopri Drone Harvest e prova PureRecord. Giochi indie e app Android di MK Forge Games.">
+  <meta property="og:image" content="https://stackitvinfo-creator.github.io/media/katzenhai-2.webp">
+  <link rel="icon" href="../deep-dive/art/lampi-an-froh.webp">
+  <link rel="stylesheet" href="../style.css">
+  <script defer src="../releases.js"></script>
+  <script defer src="../site.js"></script>
 </head>
-<body>
-<header class="wrap top" id="start"><a class="logo" href="#start" aria-label="Home di MK Forge Games"><img src="/media/mk-forge-games.webp" alt="MK Forge Games" width="640" height="360"></a><nav class="nav" aria-label="Navigazione principale"><a href="#projekte">Giochi e app</a><a href="#updates">Updates</a></nav><details class="language-menu"><summary aria-label="Lingua: Italiano">IT <span aria-hidden="true">▾</span></summary><ul><li><a href="/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/en/" hreflang="en" lang="en">English</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/it/" hreflang="it" lang="it" aria-current="page">Italiano</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li></ul></details></header>
+<body id="start" data-store="Su Google Play" data-test="Iscriviti al playtest">
+<header>
+  <div class="wrap top">
+    <a class="brand" href="#start"><img src="../media/mk-forge-games.webp" alt="MK Forge Games" width="640" height="360"></a>
+    <nav id="nav" aria-label="Navigazione principale">
+      <a href="#start" aria-current="location">Home</a>
+      <a href="#projekte">Giochi e app</a>
+      <a href="#updates">Novità</a>
+      <a href="#studio">Studio</a>
+    </nav>
+    <div class="tools">
+      <a class="social" aria-label="MK Forge Games · X" href="https://x.com/Stacki91" target="_blank" rel="noopener"><svg class="icon x" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M18.5 2h3.3l-7.3 8.3L23 22h-6.7l-5.2-7.1L4.9 22H1.5l8-9.1L1.3 2h6.9l4.7 6.4zM17.4 20h1.9L7.1 3.9H5z"/></svg></a>
+      <details class="locale">
+        <summary aria-label="Lingua: Italiano"><svg class="icon globe" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>IT <svg class="icon down" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary>
+        <ul><li><a href="../index.html" lang="de" hreflang="de">Deutsch</a></li><li><a href="../en/index.html" lang="en" hreflang="en">English</a></li><li><a href="../fr/index.html" lang="fr" hreflang="fr">Français</a></li><li><a href="../it/index.html" lang="it" hreflang="it" aria-current="page">Italiano</a></li><li><a href="../pl/index.html" lang="pl" hreflang="pl">Polski</a></li><li><a href="../ru/index.html" lang="ru" hreflang="ru">Русский</a></li></ul>
+      </details>
+      <button id="menu" aria-label="Navigazione principale" aria-expanded="false" aria-controls="nav"><svg class="icon menu" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18M3 12h18M3 19h18"/></svg><svg class="icon close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14m0-14L5 19"/></svg></button>
+    </div>
+  </div>
+</header>
 <main>
-<section class="masthead" aria-labelledby="start-title"><div class="wrap lead"><p class="eyebrow">MK FORGE GAMES · STUDIO INDIPENDENTE</p><h1 id="start-title">Giochi e app.</h1><p>Sono Marcel. Dopo il lavoro sviluppo giochi e app per Android. Ecco i progetti a cui sto lavorando.</p><a class="jump" href="#projekte">Scopri i progetti <span aria-hidden="true">↓</span></a></div></section>
-<section class="wrap ingame" aria-label="Drone Harvest: scena di gioco"><figure class="gameframe"><img src="/media/drone-harvest-hero.webp" alt="Droni e un alieno gigante nel deserto di Drone Harvest" width="1280" height="720"><figcaption class="scenebar"><div><p class="eyebrow">Drone Harvest · Scena di gioco</p><strong>Un boss nel deserto</strong></div><a class="play" data-trailer data-title="Drone Harvest · Trailer di gameplay" href="/media/drone-harvest.mp4"><span aria-hidden="true">▶</span>Guarda il gameplay</a></figcaption></figure></section>
-<section class="wrap shelf" id="projekte" aria-labelledby="projekte-title">
-<div class="heading"><h2 id="projekte-title">Progetti in corso</h2><span>Android</span></div>
-<article id="drone-harvest" class="project drone-harvest" aria-labelledby="drone-harvest-title">
-<div class="visual"><img src="/media/drone-harvest.webp" alt="Drone Harvest: Droni in combattimento contro creature nel deserto" width="960" height="540" loading="lazy"><a class="play" data-trailer data-title="Drone Harvest · Trailer di gameplay" href="/media/drone-harvest.mp4" aria-label="Drone Harvest: Guarda il trailer di gameplay"><span aria-hidden="true">▶</span>Guarda il trailer</a></div>
-<div class="project-copy"><div class="eyebrow"><span>01 /</span> FANTASCIENZA · SPARATUTTO A ESTRAZIONE</div><h3 id="drone-harvest-title">Drone Harvest</h3><p>Esplora mondi alieni, potenzia i droni e raccogli xenoplasma. Fatti strada fino all’estrazione o prova a resistere a un’altra ondata nell’arena.</p>
-<div class="actions"><a class="primary" href="https://docs.google.com/forms/d/e/1FAIpQLSdViAo1v-JYcnvOv79tnSUdqWfLUUAE7t8YLVhNkHV1LjWRew/viewform">Iscriviti al playtest <span aria-hidden="true">↗</span></a><a class="privacy" href="/drone-harvest-datenschutz/" aria-label="Informativa sulla privacy di Drone Harvest">Informativa sulla privacy</a></div></div></article>
-<article id="katzenhai" class="project katzenhai" aria-labelledby="katzenhai-title">
-<div class="visual"><img src="/media/katzenhai-titelbild.webp" alt="Katzenhai: Un gatto pesca dalla sua barca di carta al chiaro di luna" width="1024" height="500" loading="lazy"><a class="play" data-trailer data-title="Katzenhai · Trailer invernale · inglese" href="/media/katzenhai.mp4" aria-label="Katzenhai: Guarda il trailer invernale in inglese"><span aria-hidden="true">▶</span>Guarda il trailer</a></div>
-<div class="project-copy"><div class="eyebrow"><span>02 /</span> COZY · AVVENTURA DI PESCA</div><h3 id="katzenhai-title">Katzenhai</h3><p>Un gatto, una barca di carta e un mare pieno di pesci. Esplora le profondità e costruisci il tuo acquario di carta.</p>
-<div class="actions"><a class="primary" href="https://docs.google.com/forms/d/e/1FAIpQLSd2jwlXVylg1mB7dL7ItS-7tuAp1d6KdngBnQdOkUZv2yv_Gg/viewform">Iscriviti al playtest <span aria-hidden="true">↗</span></a><a class="privacy" href="/katzenhai-datenschutz/" aria-label="Informativa sulla privacy di Katzenhai">Informativa sulla privacy</a></div></div></article>
-<article id="purerecord" class="project purerecord" aria-labelledby="purerecord-title">
-<div class="visual"><img src="/media/purerecord.webp" alt="PureRecord: Editor video multitraccia" width="720" height="800" loading="lazy"><a class="play" data-trailer data-title="PureRecord · Demo dell’editor · inglese" href="/media/purerecord.mp4" aria-label="PureRecord: Guarda la demo dell’editor in inglese"><span aria-hidden="true">▶</span>Guarda la demo</a></div>
-<div class="project-copy"><div class="eyebrow"><span>03 /</span> ANDROID · REGISTRAZIONE SCHERMO</div><h3 id="purerecord-title">PureRecord</h3><p>Registra lo schermo e monta i tuoi clip direttamente sul telefono. Senza pubblicità né abbonamento.</p>
-<div class="actions"><a class="primary" href="https://play.google.com/store/apps/details?id=de.purerecord.app">Su Google Play <span aria-hidden="true">↗</span></a><a class="privacy" href="/purerecord-datenschutz/" aria-label="Informativa sulla privacy di PureRecord">Informativa sulla privacy</a></div></div></article>
-</section>
-<section class="wrap news" id="updates" aria-labelledby="updates-title">
-<div class="heading"><h2 id="updates-title">Novità dallo studio</h2></div>
-<div class="newsgrid">
-<article class="newsitem"><div class="newsbody"><p class="eyebrow">Katzenhai · <time datetime="2026-12-09">09.12.2026</time></p><h3>L’inverno in Katzenhai</h3><p>Neve negli abissi, un acquario di carta e tre nuovi mondi tra le nuvole.</p><div class="newslinks"><a data-trailer data-title="Katzenhai · Trailer invernale" href="/media/katzenhai.mp4">Guarda il video</a><a href="https://x.com/Stacki91/status/2130765885258264749">Post su X ↗</a></div></div><a class="news-preview" data-trailer data-title="Katzenhai · Trailer invernale" href="/media/katzenhai.mp4" aria-label="Guarda il video" style="--poster:url(/media/katzenhai.webp)"><img src="/media/katzenhai.webp" alt="" loading="lazy" decoding="async"><span class="preview-tag" aria-hidden="true">1:01</span></a></article>
-<article class="newsitem"><div class="newsbody"><p class="eyebrow">Drone Harvest · <time datetime="2026-12-09">09.12.2026</time></p><h3>Il tutorial: prima e dopo</h3><p>Dopo i primi riscontri del playtest, Nora mostra i suggerimenti proprio dove servono.</p><div class="newslinks"><a data-trailer data-title="Drone Harvest · Tutorial" href="/media/drone-harvest-tutorial.mp4">Guarda il confronto</a><a href="https://x.com/Stacki91/status/2130749412507083259">Post su X ↗</a></div></div><a class="news-preview" data-trailer data-title="Drone Harvest · Tutorial" href="/media/drone-harvest-tutorial.mp4" aria-label="Guarda il confronto" style="--poster:url(/media/drone-harvest-tutorial.webp)"><img src="/media/drone-harvest-tutorial.webp" alt="" loading="lazy" decoding="async"><span class="preview-tag" aria-hidden="true">0:22</span></a></article>
-</div></section>
+  <h1 class="sr">MK Forge Games · Giochi e app</h1>
+  <section class="feature" aria-label="In primo piano">
+    <div aria-live="polite">
+    <article class="slide katzenhai" aria-label="Katzenhai">
+      <div class="scene"><svg class="harbor" aria-hidden="true" viewBox="0 0 1080 600" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="mist"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".39" stop-color="#fff" stop-opacity="0"/><stop offset=".62" stop-color="#fff"/></linearGradient>
+          <linearGradient id="water"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".54" stop-color="#fff"/></linearGradient>
+          <mask id="waves"><rect width="1080" height="600" fill="url(#water)"/></mask>
+          <mask id="horizon"><rect width="1080" height="600" fill="url(#mist)"/></mask>
+          <radialGradient id="glow"><stop stop-color="#ffd96d" stop-opacity=".85"/><stop offset="1" stop-color="#ffb331" stop-opacity="0"/></radialGradient>
+        </defs>
+        <g mask="url(#horizon)">
+          <svg width="1080" height="239" overflow="hidden">
+            <image href="../deep-dive/art/hafen.webp" x="415" y="-747" width="665" height="1330" preserveAspectRatio="none" class="port"/>
+          </svg>
+          <svg y="238" width="1080" height="254" overflow="hidden">
+            <image href="../deep-dive/art/hafen.webp" x="415" y="-705" width="665" height="952" preserveAspectRatio="none" class="port"/>
+          </svg>
+        </g>
+        <g mask="url(#waves)">
+          <image href="../deep-dive/art/wellenband.webp" x="-55" y="438" width="1160" height="174" preserveAspectRatio="none" />
+          <g class="float">
+            <g transform="translate(655 447) scale(2.12)">
+              <image href="../deep-dive/art/boot-zeitung-hinten.webp" x="-118" y="-174" width="200" height="170" preserveAspectRatio="none" />
+            <image href="../deep-dive/art/schwanz-mio.webp" x="-54" y="-80" width="62" height="72" preserveAspectRatio="none" />
+            <image href="../deep-dive/art/mantel-gelb.webp" x="-30" y="-72" width="98" height="70" preserveAspectRatio="none" />
+            <image href="../deep-dive/art/angel-bambus.webp" x="8" y="-136" width="134" height="128" preserveAspectRatio="none" />
+            <image href="../deep-dive/art/pfoten-mio.webp" x="20" y="-74" width="54" height="52" preserveAspectRatio="none" />
+            <image href="../deep-dive/art/kopf-mio-muffig.webp" x="-32" y="-140" width="96" height="94" preserveAspectRatio="none" />
+            <image href="../deep-dive/art/hut-gelb.webp" x="-32" y="-140" width="96" height="94" preserveAspectRatio="none" />
+            <image href="../deep-dive/art/boot-zeitung-vorne.webp" x="-114" y="-60" width="230" height="96" preserveAspectRatio="none" />
+              <g class="line">
+                <path d="M128 -113v43" stroke="#fff4d8" stroke-width="1"/>
+                <circle cx="128" cy="-47" r="44" fill="url(#glow)"/>
+                <image href="../deep-dive/art/lampi-an-froh.webp" x="103" y="-74" width="50" height="54" preserveAspectRatio="none" />
+              </g>
+            </g>
+          </g>
+          <image href="../deep-dive/art/wellenband.webp" x="-125" y="461" width="1280" height="193" preserveAspectRatio="none" />
+          <image href="../deep-dive/art/wellenband.webp" x="-230" y="502" width="1340" height="173" preserveAspectRatio="none" opacity=".68"/>
+        </g>
+      </svg></div>
+      <div class="wrap pitch">
+        <p class="kicker"><svg class="icon games" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5h8c3 0 4 2 5 6l1 5c.6 4-2.3 5.2-5 2l-2-2H9l-2 2c-2.7 3.2-5.6 2-5-2l1-5c1-4 2-6 5-6Z"/><path d="M6 10.5h4M8 8.5v4M15.5 11.6h.1M18 9h.1"/></svg>Avventura di pesca<span></span>Demo web</p>
+        <h2>Katzenhai</h2>
+        <p class="intro">Guida Lampi in un mare di carta. Prendi i pesci e prova a raggiungere i 250 metri!</p>
+        <div class="actions"><a class="btn primary" data-preview="game" data-title="Katzenhai · Deep Dive" href="../deep-dive/index.html?lang=it"><svg class="icon play" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M5 4c0-1.6 1.6-2.2 3-1.4l13 8c1 .6 1 2.2 0 2.8l-13 8c-1.4.8-3 .2-3-1.4z"/></svg>Gioca a Deep Dive</a><a class="btn secondary" data-video data-title="Katzenhai · Trailer" href="../media/katzenhai-0.1.20.mp4"><svg class="icon film" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 9h20M8 4l3 5m3-5 3 5M3 4l3 5"/></svg>Guarda il trailer</a></div>
+      </div>
+    </article>
+    <article class="slide drone-harvest" aria-label="Drone Harvest" hidden>
+      <div class="scene"><img class="cabin" src="../media/drone-harvest-cabin.webp" width="1672" height="941" alt="" loading="lazy"></div>
+      <div class="wrap pitch">
+        <p class="kicker"><svg class="icon games" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5h8c3 0 4 2 5 6l1 5c.6 4-2.3 5.2-5 2l-2-2H9l-2 2c-2.7 3.2-5.6 2-5-2l1-5c1-4 2-6 5-6Z"/><path d="M6 10.5h4M8 8.5v4M15.5 11.6h.1M18 9h.1"/></svg>Sparatutto a estrazione<span></span>Android</p>
+        <h2><img src="../media/drone-harvest-logo.webp" loading="lazy" alt="Drone Harvest"></h2>
+        <p class="intro">Raccogli xenoplasma, potenzia i droni e torna alla navetta in tempo.</p>
+        <div class="actions"><a class="release btn primary" href="https://docs.google.com/forms/d/e/1FAIpQLSdViAo1v-JYcnvOv79tnSUdqWfLUUAE7t8YLVhNkHV1LjWRew/viewform" target="_blank" rel="noopener" data-release="drone-harvest"><span>Iscriviti al playtest</span><svg class="icon external" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="btn secondary" data-video data-title="Drone Harvest · Trailer" href="../media/drone-harvest.mp4"><svg class="icon film" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 9h20M8 4l3 5m3-5 3 5M3 4l3 5"/></svg>Guarda il trailer</a></div>
+      </div>
+    </article>
+    <article class="slide purerecord" aria-label="PureRecord" hidden>
+      <div class="scene"><span class="phones" aria-hidden="true"><img src="../purerecord/images/it-timeline.webp" alt="" width="720" height="1440"><img src="../purerecord/images/it-home.webp" alt="" width="720" height="1440"></span></div>
+      <div class="wrap pitch">
+        <p class="kicker"><svg class="icon apps" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="2" width="13" height="20" rx="3"/><path d="M11 18.5h2"/></svg>Registrazione e montaggio<span></span>Android</p>
+        <h2><span aria-hidden="true" class="record-mark"><i></i></span>PureRecord</h2>
+        <p class="intro">Dalla prima ripresa al montaggio finale. Esplora la registrazione e l’editor nell’anteprima.</p>
+        <div class="actions"><a class="btn primary" data-preview="app" data-title="PureRecord" href="../purerecord/index.html?lang=it"><svg class="icon apps" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="2" width="13" height="20" rx="3"/><path d="M11 18.5h2"/></svg>Prova l’app</a><a class="btn secondary" data-video data-title="PureRecord · Video dell’editor" href="../media/purerecord.mp4"><svg class="icon film" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 9h20M8 4l3 5m3-5 3 5M3 4l3 5"/></svg>Video dell’editor</a></div>
+      </div>
+    </article>
+    </div>
+    <div class="wrap reel">
+      <div class="controls" hidden>
+        <button class="circle" type="button" aria-label="Indietro" data-turn="-1"><svg class="icon previous" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button><button class="circle" type="button" aria-label="Avanti" data-turn="1"><svg class="icon next" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button>
+        <div class="ticks"><button type="button" data-slide="0" aria-label="Katzenhai" aria-pressed="true"></button><button type="button" data-slide="1" aria-label="Drone Harvest" aria-pressed="false"></button><button type="button" data-slide="2" aria-label="PureRecord" aria-pressed="false"></button></div>
+      </div>
+      <a class="shots" href="../media/katzenhai-1.webp" data-gallery="katzenhai" aria-label="Katzenhai · Schermate"><svg class="icon gallery" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="2.5" width="16" height="16" rx="3"/><path d="M2 7v12a3 3 0 0 0 3 3h12M6 15l4-4 3 3 4-5 4 5"/><circle cx="11" cy="7" r="1"/></svg>Schermate</a><a class="shots off" href="../media/drone-harvest-1.webp" data-gallery="drone-harvest" aria-label="Drone Harvest · Schermate"><svg class="icon gallery" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="2.5" width="16" height="16" rx="3"/><path d="M2 7v12a3 3 0 0 0 3 3h12M6 15l4-4 3 3 4-5 4 5"/><circle cx="11" cy="7" r="1"/></svg>Schermate</a><a class="shots off" href="../purerecord/images/it-home.webp" data-gallery="purerecord" aria-label="PureRecord · Schermate"><svg class="icon gallery" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="2.5" width="16" height="16" rx="3"/><path d="M2 7v12a3 3 0 0 0 3 3h12M6 15l4-4 3 3 4-5 4 5"/><circle cx="11" cy="7" r="1"/></svg>Schermate</a>
+    </div>
+  </section>
+  <section class="wrap shelf" id="projekte" aria-labelledby="catalog">
+    <div class="section-head">
+      <h2 id="catalog">Giochi e app</h2>
+      <div class="filters" role="group" aria-labelledby="catalog" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">Tutti</button><button type="button" data-filter="games" aria-pressed="false"><svg class="icon games" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5h8c3 0 4 2 5 6l1 5c.6 4-2.3 5.2-5 2l-2-2H9l-2 2c-2.7 3.2-5.6 2-5-2l1-5c1-4 2-6 5-6Z"/><path d="M6 10.5h4M8 8.5v4M15.5 11.6h.1M18 9h.1"/></svg>Giochi</button><button type="button" data-filter="apps" aria-pressed="false"><svg class="icon apps" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="2" width="13" height="20" rx="3"/><path d="M11 18.5h2"/></svg>App</button>
+      </div>
+    </div>
+    <div class="grid">
+      <article id="katzenhai" class="project" data-type="games" data-pictures="../media/katzenhai-1.webp ../media/katzenhai-2.webp ../media/katzenhai-3.webp ../media/katzenhai-4.webp">
+        <a class="cover" href="../media/katzenhai-1.webp" data-gallery="katzenhai" aria-label="Katzenhai · Schermate">
+          <span class="ocean"><img class="fish" src="../deep-dive/art/goldfisch.webp" alt=""><img class="lamp" src="../deep-dive/art/lampi-an-froh.webp" alt=""><img class="small-fish" src="../deep-dive/art/streifling.webp" alt=""></span>
+          <span class="count"><svg class="icon gallery" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="2.5" width="16" height="16" rx="3"/><path d="M2 7v12a3 3 0 0 0 3 3h12M6 15l4-4 3 3 4-5 4 5"/><circle cx="11" cy="7" r="1"/></svg> 4</span>
+        </a>
+        <div class="copy">
+          <h3>Katzenhai</h3>
+          <p>Avventura di pesca · Android</p>
+          <div class="links"><a class="play-link" data-preview="game" data-title="Katzenhai · Deep Dive" href="../deep-dive/index.html?lang=it"><svg class="icon play" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M5 4c0-1.6 1.6-2.2 3-1.4l13 8c1 .6 1 2.2 0 2.8l-13 8c-1.4.8-3 .2-3-1.4z"/></svg>Gioca a Deep Dive</a><a class="release " href="https://docs.google.com/forms/d/e/1FAIpQLSd2jwlXVylg1mB7dL7ItS-7tuAp1d6KdngBnQdOkUZv2yv_Gg/viewform" target="_blank" rel="noopener" data-release="katzenhai"><span>Iscriviti al playtest</span><svg class="icon external" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+        </div>
+      </article>
+      <article id="drone-harvest" class="project" data-type="games" data-pictures="../media/drone-harvest-1.webp ../media/drone-harvest-2.webp ../media/drone-harvest-3.webp ../media/drone-harvest-4.webp">
+        <a class="cover" href="../media/drone-harvest-1.webp" data-gallery="drone-harvest" aria-label="Drone Harvest · Schermate">
+          <img class="steppe" src="../media/drone-harvest-steppe.webp" alt="" width="1600" height="534">
+          <span class="count"><svg class="icon gallery" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="2.5" width="16" height="16" rx="3"/><path d="M2 7v12a3 3 0 0 0 3 3h12M6 15l4-4 3 3 4-5 4 5"/><circle cx="11" cy="7" r="1"/></svg> 4</span>
+        </a>
+        <div class="copy">
+          <h3>Drone Harvest</h3>
+          <p>Sparatutto a estrazione · Android</p>
+          <div class="links"><a class="release play-link" href="https://docs.google.com/forms/d/e/1FAIpQLSdViAo1v-JYcnvOv79tnSUdqWfLUUAE7t8YLVhNkHV1LjWRew/viewform" target="_blank" rel="noopener" data-release="drone-harvest"><span>Iscriviti al playtest</span><svg class="icon external" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="more" data-video data-title="Drone Harvest · Trailer" href="../media/drone-harvest.mp4"><svg class="icon film" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 9h20M8 4l3 5m3-5 3 5M3 4l3 5"/></svg>Guarda il trailer</a></div>
+        </div>
+      </article>
+      <article id="purerecord" class="project" data-type="apps" data-pictures="../purerecord/images/it-home.webp ../purerecord/images/it-timeline.webp ../purerecord/images/it-audio.webp ../purerecord/images/it-transitions.webp ../purerecord/images/it-mixer.webp ../purerecord/images/it-export.webp">
+        <a class="cover" href="../purerecord/images/it-home.webp" data-gallery="purerecord" aria-label="PureRecord · Schermate">
+          <span class="phones" aria-hidden="true"><img src="../purerecord/images/it-timeline.webp" alt="" width="720" height="1440"><img src="../purerecord/images/it-home.webp" alt="" width="720" height="1440"></span><span aria-hidden="true" class="record-mark"><i></i></span>
+          <span class="count"><svg class="icon gallery" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="2.5" width="16" height="16" rx="3"/><path d="M2 7v12a3 3 0 0 0 3 3h12M6 15l4-4 3 3 4-5 4 5"/><circle cx="11" cy="7" r="1"/></svg> 6</span>
+        </a>
+        <div class="copy">
+          <h3>PureRecord</h3>
+          <p>Registrazione e montaggio · Android</p>
+          <div class="links"><a class="play-link" data-preview="app" data-title="PureRecord" href="../purerecord/index.html?lang=it"><svg class="icon apps" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="2" width="13" height="20" rx="3"/><path d="M11 18.5h2"/></svg>Prova l’app</a><a class="release " href="https://play.google.com/store/apps/details?id=de.purerecord.app" target="_blank" rel="noopener" data-release="purerecord"><span>Su Google Play</span><svg class="icon external" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="wrap news" id="updates" aria-labelledby="posts">
+    <h2 id="posts">Novità dallo studio</h2>
+    <div class="news-grid">
+      <article class="update">
+        <a class="clip" data-video href="../media/katzenhai.mp4" data-title="Archivio · L’inverno in Katzenhai" aria-label="Guarda il video">
+          <img loading="lazy" alt="" src="../media/katzenhai-2.webp">
+          <span><svg class="icon play" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M5 4c0-1.6 1.6-2.2 3-1.4l13 8c1 .6 1 2.2 0 2.8l-13 8c-1.4.8-3 .2-3-1.4z"/></svg> 1:01</span>
+        </a>
+        <div><small>Katzenhai · <time datetime="2026-12-09">09.12.2026</time></small>
+        <h3>L’inverno in Katzenhai</h3><p>Neve negli abissi, un acquario di carta e tre nuovi mondi tra le nuvole.</p>
+        <a href="https://x.com/Stacki91/status/2130765885258264749" target="_blank" rel="noopener">Post su X <svg class="icon external" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+      </article>
+      <article class="update">
+        <a class="clip" data-video href="../media/drone-harvest-tutorial.mp4" data-title="Archivio · Il tutorial: prima e dopo" aria-label="Guarda il confronto">
+          <img loading="lazy" alt="" src="../media/drone-harvest-1.webp">
+          <span><svg class="icon play" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M5 4c0-1.6 1.6-2.2 3-1.4l13 8c1 .6 1 2.2 0 2.8l-13 8c-1.4.8-3 .2-3-1.4z"/></svg> 0:22</span>
+        </a>
+        <div><small>Drone Harvest · <time datetime="2026-12-09">09.12.2026</time></small>
+        <h3>Il tutorial: prima e dopo</h3><p>Dopo i primi riscontri del playtest, Nora mostra i suggerimenti proprio dove servono.</p>
+        <a href="https://x.com/Stacki91/status/2130749412507083259" target="_blank" rel="noopener">Post su X <svg class="icon external" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+      </article>
+    </div>
+  </section>
+  <section id="studio">
+    <div class="wrap">
+      <h2>MK Forge Games</h2><p>Sono Marcel. Dopo il lavoro sviluppo giochi e app per Android.</p>
+      <a href="https://x.com/Stacki91" target="_blank" rel="noopener"><svg class="icon x" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M18.5 2h3.3l-7.3 8.3L23 22h-6.7l-5.2-7.1L4.9 22H1.5l8-9.1L1.3 2h6.9l4.7 6.4zM17.4 20h1.9L7.1 3.9H5z"/></svg> @Stacki91 <svg class="icon external" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </div>
+  </section>
 </main>
-<footer class="wrap footer"><span>MK Forge Games</span><div class="footer-links"><a href="#start">Torna in alto ↑</a></div></footer>
-<dialog id="trailer" aria-labelledby="trailer-title"><div class="dialog-bar"><h2 id="trailer-title">Trailer</h2><form method="dialog"><button autofocus>Chiudi</button></form></div><video controls playsinline preload="none"></video></dialog>
-<script>
-const dialog=document.querySelector('#trailer'),player=dialog.querySelector('video'),title=dialog.querySelector('h2');
-if(typeof dialog.showModal==='function'){
-document.querySelectorAll('[data-trailer]').forEach(link=>link.addEventListener('click',event=>{
-if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
-event.preventDefault(); title.textContent=link.dataset.title; player.src=link.href;dialog.showModal();player.play().catch(()=>{});
-}));
-dialog.addEventListener('close',()=>{player.pause();player.removeAttribute('src');player.load();});
-}
-</script>
-</body></html>
-
-
+<footer class="wrap">
+  <a class="brand" href="#start"><img src="../media/mk-forge-games.webp" alt="MK Forge Games" width="640" height="360"></a>
+  <div class="privacy"><span>Informativa sulla privacy</span><a href="https://stackitvinfo-creator.github.io/katzenhai-datenschutz/">Katzenhai</a><a href="https://stackitvinfo-creator.github.io/drone-harvest-datenschutz/">Drone Harvest</a><a href="https://stackitvinfo-creator.github.io/purerecord-datenschutz/">PureRecord</a></div>
+  <a href="#start">Torna in alto<svg class="icon up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+</footer>
+<dialog id="viewer" aria-labelledby="caption">
+  <div class="bar"><h2 id="caption"></h2><button class="circle" autofocus aria-label="Chiudi"><svg class="icon close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14m0-14L5 19"/></svg></button></div>
+  <div class="screen"></div>
+  <div class="paging"><button class="circle" type="button" aria-label="Indietro" data-page="-1"><svg class="icon previous" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button><button class="circle" type="button" aria-label="Avanti" data-page="1"><svg class="icon next" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button><div class="thumbs"></div><output></output></div>
+</dialog>
+</body>
+</html>

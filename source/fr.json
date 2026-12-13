@@ -1,0 +1,50 @@
+{
+  "title": "MK Forge Games | Jeux indépendants et applis Android",
+  "nav": "Navigation principale",
+  "projects": "Jeux et applis",
+  "press": "Du nouveau à l’atelier",
+  "lang": "Langue: Français",
+  "privacy": "Politique de confidentialité",
+  "close": "Fermer",
+  "back": "Retour en haut",
+  "test": "Participer au test",
+  "store": "Sur Google Play",
+  "video": "Voir la bande-annonce",
+  "studio": "Moi, c’est Marcel. Je crée des jeux et des applis Android après le travail.",
+  "news": [
+    {
+      "title": "L’hiver dans Katzenhai",
+      "body": "De la neige dans les abysses, un aquarium en papier et trois nouveaux mondes dans le ciel.",
+      "link": "Publication sur X",
+      "watch": "Voir la vidéo"
+    },
+    {
+      "title": "Le tutoriel : avant et après",
+      "body": "Suite aux premiers retours du test, Nora affiche les indications là où tu en as besoin.",
+      "link": "Publication sur X",
+      "watch": "Voir la comparaison"
+    }
+  ],
+  "home": "Accueil",
+  "shortNews": "Actus",
+  "about": "Studio",
+  "all": "Tout",
+  "games": "Jeux",
+  "apps": "Applis",
+  "preview": "Essayer l’appli",
+  "play": "Jouer à Deep Dive",
+  "focus": "À la une",
+  "gallery": "Captures d’écran",
+  "previous": "Précédent",
+  "next": "Suivant",
+  "kh": "Guide Lampi dans un océan de papier. Attrape des poissons et atteins les 250 mètres !",
+  "dh": "Récolte du xénoplasma, améliore tes drones et rejoins la navette à temps.",
+  "pr": "Du premier plan au montage final, explore les outils d’enregistrement et de montage.",
+  "khGenre": "Aventure de pêche",
+  "prGenre": "Capture et montage vidéo",
+  "dhGenre": "Jeu de tir et d’extraction",
+  "browser": "Démo web",
+  "editor": "Vidéo de l’éditeur",
+  "archive": "Archives",
+  "meta": "Joue à Katzenhai dans ton navigateur, découvre Drone Harvest et essaie PureRecord. Jeux et applis Android de MK Forge Games."
+}

@@ -1,0 +1,50 @@
+{
+  "title": "MK Forge Games | Giochi indie e app Android",
+  "nav": "Navigazione principale",
+  "projects": "Giochi e app",
+  "press": "Novità dallo studio",
+  "lang": "Lingua: Italiano",
+  "privacy": "Informativa sulla privacy",
+  "close": "Chiudi",
+  "back": "Torna in alto",
+  "test": "Iscriviti al playtest",
+  "store": "Su Google Play",
+  "video": "Guarda il trailer",
+  "studio": "Sono Marcel. Dopo il lavoro sviluppo giochi e app per Android.",
+  "news": [
+    {
+      "title": "L’inverno in Katzenhai",
+      "body": "Neve negli abissi, un acquario di carta e tre nuovi mondi tra le nuvole.",
+      "link": "Post su X",
+      "watch": "Guarda il video"
+    },
+    {
+      "title": "Il tutorial: prima e dopo",
+      "body": "Dopo i primi riscontri del playtest, Nora mostra i suggerimenti proprio dove servono.",
+      "link": "Post su X",
+      "watch": "Guarda il confronto"
+    }
+  ],
+  "home": "Home",
+  "shortNews": "Novità",
+  "about": "Studio",
+  "all": "Tutti",
+  "games": "Giochi",
+  "apps": "App",
+  "preview": "Prova l’app",
+  "play": "Gioca a Deep Dive",
+  "focus": "In primo piano",
+  "gallery": "Schermate",
+  "previous": "Indietro",
+  "next": "Avanti",
+  "kh": "Guida Lampi in un mare di carta. Prendi i pesci e prova a raggiungere i 250 metri!",
+  "dh": "Raccogli xenoplasma, potenzia i droni e torna alla navetta in tempo.",
+  "pr": "Dalla prima ripresa al montaggio finale. Esplora la registrazione e l’editor nell’anteprima.",
+  "khGenre": "Avventura di pesca",
+  "prGenre": "Registrazione e montaggio",
+  "dhGenre": "Sparatutto a estrazione",
+  "browser": "Demo web",
+  "editor": "Video dell’editor",
+  "archive": "Archivio",
+  "meta": "Gioca a Katzenhai nel browser, scopri Drone Harvest e prova PureRecord. Giochi indie e app Android di MK Forge Games."
+}

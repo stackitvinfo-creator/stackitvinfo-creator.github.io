@@ -1,0 +1,50 @@
+{
+  "title": "MK Forge Games | Gry indie i aplikacje na Androida",
+  "nav": "Menu główne",
+  "projects": "Gry i aplikacje",
+  "press": "Nowości ze studia",
+  "lang": "Język: Polski",
+  "privacy": "Polityka prywatności",
+  "close": "Zamknij",
+  "back": "Wróć na górę",
+  "test": "Dołącz do testów",
+  "store": "W Google Play",
+  "video": "Obejrzyj zwiastun",
+  "studio": "Mam na imię Marcel. Po pracy tworzę gry i aplikacje na Androida.",
+  "news": [
+    {
+      "title": "Zima w Katzenhai",
+      "body": "Śnieg w morskich głębinach, papierowe akwarium i trzy nowe światy w chmurach.",
+      "link": "Post na X",
+      "watch": "Obejrzyj film"
+    },
+    {
+      "title": "Samouczek: przed i po",
+      "body": "Po pierwszych uwagach z testów Nora wyświetla podpowiedzi dokładnie tam, gdzie ich potrzebujesz.",
+      "link": "Post na X",
+      "watch": "Zobacz porównanie"
+    }
+  ],
+  "home": "Start",
+  "shortNews": "Nowości",
+  "about": "Studio",
+  "all": "Wszystkie",
+  "games": "Gry",
+  "apps": "Aplikacje",
+  "preview": "Wypróbuj aplikację",
+  "play": "Zagraj w Deep Dive",
+  "focus": "Polecamy",
+  "gallery": "Zrzuty ekranu",
+  "previous": "Wstecz",
+  "next": "Dalej",
+  "kh": "Poprowadź Lampiego przez papierowy ocean. Złap ryby i dotrzyj na głębokość 250 metrów!",
+  "dh": "Zbieraj ksenoplazmę, ulepszaj drony i wróć na czas do wahadłowca.",
+  "pr": "Od pierwszego klipu po gotowy film. Poznaj nagrywanie i montaż w interaktywnym podglądzie.",
+  "khGenre": "Wędkarska przygoda",
+  "prGenre": "Nagrywanie i montaż",
+  "dhGenre": "Strzelanka ekstrakcyjna",
+  "browser": "Demo w przeglądarce",
+  "editor": "Film o edytorze",
+  "archive": "Archiwum",
+  "meta": "Zagraj w Katzenhai w przeglądarce, odkryj Drone Harvest i wypróbuj PureRecord. Gry i aplikacje na Androida od MK Forge Games."
+}

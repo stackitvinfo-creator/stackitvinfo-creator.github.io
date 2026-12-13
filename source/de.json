@@ -1,0 +1,50 @@
+{
+  "title": "MK Forge Games | Indie-Spiele &amp; Android-Apps",
+  "nav": "Hauptnavigation",
+  "projects": "Spiele &amp; Apps",
+  "press": "Neuigkeiten",
+  "lang": "Sprache: Deutsch",
+  "privacy": "Datenschutzerklärung",
+  "close": "Schließen",
+  "back": "Nach oben",
+  "test": "Zum Playtest",
+  "store": "Auf Google Play",
+  "video": "Trailer ansehen",
+  "studio": "Ich bin Marcel. Nach Feierabend entwickle ich unter dem Namen MK Forge Games Spiele und Apps für Android.",
+  "news": [
+    {
+      "title": "Winter in Katzenhai",
+      "body": "Schnee in der Tiefsee, ein Papier-Aquarium und drei neue Himmelswelten.",
+      "link": "Beitrag auf X",
+      "watch": "Winterclip ansehen"
+    },
+    {
+      "title": "Das Tutorial im Vorher-Nachher-Vergleich",
+      "body": "Nach dem ersten Playtest-Feedback zeigt Nora die Hinweise direkt dort, wo du sie brauchst.",
+      "link": "Beitrag auf X",
+      "watch": "Vergleich ansehen"
+    }
+  ],
+  "home": "Start",
+  "shortNews": "News",
+  "about": "Studio",
+  "all": "Alle",
+  "games": "Spiele",
+  "apps": "Apps",
+  "preview": "App ausprobieren",
+  "play": "Deep Dive spielen",
+  "focus": "Im Fokus",
+  "gallery": "Screenshots",
+  "previous": "Zurück",
+  "next": "Weiter",
+  "kh": "Tauche mit Lampi durch ein Meer aus Papier. Schaffst du es bis auf 250 Meter Tiefe?",
+  "dh": "Sammle Xenoplasma, verbessere deine Drohnen und finde rechtzeitig zurück zum Shuttle.",
+  "pr": "Vom ersten Clip bis zum fertigen Video. Erkunde Aufnahme und Schnitt in der interaktiven Vorschau.",
+  "khGenre": "Angelabenteuer",
+  "prGenre": "Bildschirmaufnahme &amp; Schnitt",
+  "dhGenre": "Extraction-Shooter",
+  "browser": "Browser-Demo",
+  "editor": "Editor-Video",
+  "archive": "Archiv",
+  "meta": "Spiele Katzenhai im Browser, entdecke Drone Harvest und probiere PureRecord aus. Indie-Spiele und Android-Apps von MK Forge Games."
+}
