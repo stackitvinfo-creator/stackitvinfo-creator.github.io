@@ -32,14 +32,18 @@ function render(lang, t) {
     phones + mark
   ];
   const titles=['Katzenhai','<img src="/media/drone-harvest-logo.webp" loading="lazy" alt="Drone Harvest">',mark+'PureRecord'];
+  const previews=[
+    ['game', 'deep-dive', 'Katzenhai · Deep Dive', t.play],
+    ['arena', 'arena', 'Drone Harvest · Arena', t.playArena],
+    ['app', 'purerecord', 'PureRecord', t.preview]
+  ];
   function release(i,cls=''){
     const target=globalThis.releases[ids[i]];
     return `<a class="release ${cls}" href="${target.url}" target="_blank" rel="noopener" data-release="${ids[i]}"><span>${target.store?t.store:t.test}</span>${icon('external')}</a>`;
   }
   function preview(i, cls) {
-    if(i===1) return release(i,cls);
-    const title = i===0 ? 'Katzenhai · Deep Dive' : 'PureRecord';
-    return `<a class="${cls}" data-preview="${i===0?'game':'app'}" data-title="${title}" href="/${i===0?'deep-dive':'purerecord'}/index.html?lang=${lang}">${icon(i===0?'play':'apps')}${i===0?t.play:t.preview}</a>`;
+    const [view, folder, title, label] = previews[i];
+    return `<a class="${cls}" data-preview="${view}" data-title="${title}" href="${root}${folder}/index.html?lang=${lang}">${icon(i===2?'apps':'play')}${label}</a>`;
   }
   function trailer(i,cls) {
     const label=i===2?t.editor:t.video;
@@ -56,7 +60,7 @@ function render(lang, t) {
     <article class="slide ${id}" aria-label="${names[i]}"${i?' hidden':''}>
       <div class="scene">${visual[i]}</div>
       <div class="wrap pitch">
-        <p class="kicker">${icon(i===2?'apps':'games')}${genre[i]}<span></span>${i===0?t.browser:'Android'}</p>
+        <p class="kicker">${icon(i===2?'apps':'games')}${genre[i]}<span></span>${i===2?'Android':t.browser}</p>
         <h2>${titles[i]}</h2>
         <p class="intro">${intro[i]}</p>
         <div class="actions">${preview(i,'btn primary')}${trailer(i,'btn secondary')}</div>
@@ -71,7 +75,7 @@ function render(lang, t) {
         <div class="copy">
           <h3>${names[i]}</h3>
           <p>${genre[i]} · Android</p>
-          <div class="links">${preview(i,'play-link')}${i===1?trailer(1,'more'):release(i)}</div>
+          <div class="links">${preview(i,'play-link')}${release(i)}</div>
         </div>
       </article>`).join('');
   const news = updates.map(update => {

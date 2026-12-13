@@ -2,7 +2,7 @@
   const find = selector => document.querySelector(selector);
   const all = selector => Array.from(document.querySelectorAll(selector));
 
-  // The same switch controls both the main page and the end of a dive.
+  // The same release targets are used here and at the end of both games.
   for (const link of all('[data-release]')) {
     const target = window.releases?.[link.dataset.release];
     if (!target) continue;

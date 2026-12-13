@@ -43,12 +43,13 @@
   "apps": "Aplikacje",
   "preview": "Wypróbuj aplikację",
   "play": "Zagraj w Deep Dive",
+  "playArena": "Zagraj na arenie",
   "focus": "Polecamy",
   "gallery": "Zrzuty ekranu",
   "previous": "Wstecz",
   "next": "Dalej",
   "kh": "Poprowadź Lampiego przez papierowy ocean. Złap ryby i dotrzyj na głębokość 250 metrów!",
-  "dh": "Zbieraj ksenoplazmę, ulepszaj drony i wróć na czas do wahadłowca.",
+  "dh": "Twój pierwszy dron ma karabin maszynowy. Zbieraj ksenoplazmę i przetrwaj 20 fal na arenie.",
   "pr": "Od pierwszego klipu po gotowy film. Poznaj nagrywanie i montaż w interaktywnym podglądzie.",
   "khGenre": "Wędkarska przygoda",
   "prGenre": "Nagrywanie i montaż",
@@ -56,5 +57,5 @@
   "browser": "Demo w przeglądarce",
   "editor": "Film o edytorze",
   "archive": "Archiwum",
-  "meta": "Zagraj w Katzenhai w przeglądarce, odkryj Drone Harvest i wypróbuj PureRecord. Gry i aplikacje na Androida od MK Forge Games."
+  "meta": "Zagraj w Katzenhai i Drone Harvest w przeglądarce i wypróbuj PureRecord. Gry i aplikacje na Androida od MK Forge Games."
 }

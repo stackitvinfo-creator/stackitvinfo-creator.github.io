@@ -43,12 +43,13 @@
   "apps": "App",
   "preview": "Prova l’app",
   "play": "Gioca a Deep Dive",
+  "playArena": "Gioca nell’arena",
   "focus": "In primo piano",
   "gallery": "Schermate",
   "previous": "Indietro",
   "next": "Avanti",
   "kh": "Guida Lampi in un mare di carta. Prendi i pesci e prova a raggiungere i 250 metri!",
-  "dh": "Raccogli xenoplasma, potenzia i droni e torna alla navetta in tempo.",
+  "dh": "Il tuo primo drone ha una mitragliatrice. Raccogli xenoplasma e supera 20 ondate nell’arena.",
   "pr": "Dalla prima ripresa al montaggio finale. Esplora la registrazione e l’editor nell’anteprima.",
   "khGenre": "Avventura di pesca",
   "prGenre": "Registrazione e montaggio",
@@ -56,5 +57,5 @@
   "browser": "Demo web",
   "editor": "Video dell’editor",
   "archive": "Archivio",
-  "meta": "Gioca a Katzenhai nel browser, scopri Drone Harvest e prova PureRecord. Giochi indie e app Android di MK Forge Games."
+  "meta": "Gioca a Katzenhai e Drone Harvest nel browser e prova PureRecord. Giochi indie e app Android di MK Forge Games."
 }

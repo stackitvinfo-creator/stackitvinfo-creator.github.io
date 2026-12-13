@@ -43,12 +43,13 @@
   "apps": "Apps",
   "preview": "App ausprobieren",
   "play": "Deep Dive spielen",
+  "playArena": "Arena spielen",
   "focus": "Im Fokus",
   "gallery": "Screenshots",
   "previous": "Zurück",
   "next": "Weiter",
   "kh": "Tauche mit Lampi durch ein Meer aus Papier. Schaffst du es bis auf 250 Meter Tiefe?",
-  "dh": "Sammle Xenoplasma, verbessere deine Drohnen und finde rechtzeitig zurück zum Shuttle.",
+  "dh": "Starte mit einer MG-Drohne, sammle Xenoplasma und überstehe 20 Wellen in der Arena.",
   "pr": "Vom ersten Clip bis zum fertigen Video. Erkunde Aufnahme und Schnitt in der interaktiven Vorschau.",
   "khGenre": "Angelabenteuer",
   "prGenre": "Bildschirmaufnahme &amp; Schnitt",
@@ -56,5 +57,5 @@
   "browser": "Browser-Demo",
   "editor": "Editor-Video",
   "archive": "Archiv",
-  "meta": "Spiele Katzenhai im Browser, entdecke Drone Harvest und probiere PureRecord aus. Indie-Spiele und Android-Apps von MK Forge Games."
+  "meta": "Spiele Katzenhai und Drone Harvest im Browser und probiere PureRecord aus. Indie-Spiele und Android-Apps von MK Forge Games."
 }

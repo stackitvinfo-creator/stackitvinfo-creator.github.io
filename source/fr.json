@@ -43,12 +43,13 @@
   "apps": "Applis",
   "preview": "Essayer l’appli",
   "play": "Jouer à Deep Dive",
+  "playArena": "Jouer en arène",
   "focus": "À la une",
   "gallery": "Captures d’écran",
   "previous": "Précédent",
   "next": "Suivant",
   "kh": "Guide Lampi dans un océan de papier. Attrape des poissons et atteins les 250 mètres !",
-  "dh": "Récolte du xénoplasma, améliore tes drones et rejoins la navette à temps.",
+  "dh": "Commence avec un drone à mitrailleuse, récolte du xénoplasma et survis à 20 vagues dans l’arène.",
   "pr": "Du premier plan au montage final, explore les outils d’enregistrement et de montage.",
   "khGenre": "Aventure de pêche",
   "prGenre": "Capture et montage vidéo",
@@ -56,5 +57,5 @@
   "browser": "Démo web",
   "editor": "Vidéo de l’éditeur",
   "archive": "Archives",
-  "meta": "Joue à Katzenhai dans ton navigateur, découvre Drone Harvest et essaie PureRecord. Jeux et applis Android de MK Forge Games."
+  "meta": "Joue à Katzenhai et à Drone Harvest dans ton navigateur et essaie PureRecord. Jeux et applis Android de MK Forge Games."
 }

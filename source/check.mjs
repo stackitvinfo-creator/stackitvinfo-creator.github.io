@@ -24,8 +24,11 @@ for (const [i,file] of pages.entries()) {
   assert.ok(page.includes(`<html lang="${lang}">`));
   assert.doesNotMatch(page,/undefined|\[object Object\]/);
   assert.equal(page.match(/rel="alternate"/g).length,languages.length);
-  assert.equal(page.match(/data-preview="game"/g).length,2);
-  assert.equal(page.match(/data-preview="app"/g).length,2);
+  for (const [view,folder] of [['game','deep-dive'],['arena','arena'],['app','purerecord']]) {
+    const links = [...page.matchAll(new RegExp(`data-preview="${view}"[^>]+href="([^"]+)"`, 'g'))];
+    assert.equal(links.length,2,`${file} must link to ${folder} in both the feature and card`);
+    for (const [,url] of links) assert.equal(url,`${lang === 'de' ? './' : '../'}${folder}/index.html?lang=${lang}`);
+  }
   const copy = JSON.parse(read('source/'+lang+'.json'));
   for (const update of updates) {
     assert.ok(copy.news[update.id]?.title && copy.news[update.id]?.body, update.id+' missing in '+lang);
@@ -46,10 +49,10 @@ for (const [i,file] of pages.entries()) {
     assert.ok(page.includes(`id="${id}"`), `${file}: #${id}`);
   }
 }
-for (const file of [...pages,'deep-dive/index.html','purerecord/index.html']) {
+for (const file of [...pages,'deep-dive/index.html','arena/index.html','purerecord/index.html']) {
   for(const [,ref] of read(file).matchAll(/(?:href|src)="([^"]+)"/g)) checkFile(ref,file);
 }
-for (const file of ['style.css','deep-dive/dive.css','purerecord/preview.css']) {
+for (const file of ['style.css','deep-dive/dive.css','arena/arena.css','purerecord/preview.css']) {
   for(const [,ref] of read(file).matchAll(/url\(["']?([^)"']+)/g)) checkFile(ref,file);
 }
 console.log(`Checked ${pages.length} languages and ${checked.size} local files.`);

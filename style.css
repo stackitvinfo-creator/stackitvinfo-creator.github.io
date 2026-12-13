@@ -243,9 +243,11 @@ dialog::backdrop { background:#020509dd; backdrop-filter:blur(8px) }
 dialog[data-view=gallery]:not(.landscape) { width:min(95vw,570px) }
 .landscape .screen img { height:auto; aspect-ratio:7/3 }
 dialog[data-view=game] { width:min(94vw,max(380px,47dvh)) }
+dialog[data-view=arena] { width:min(96vw,1282px); overflow:hidden }
 dialog[data-view=app] { width:min(96vw,820px) }
 .screen iframe { height:min(80dvh,800px) }
 [data-view=game] iframe { height:min(96dvh - 60px,920px) }
+[data-view=arena] iframe { height:min(60vw,800px,96dvh - 58px); max-height:none }
 .paging { justify-content:center; gap:clamp(10px,2vw,22px); height:76px; font-size:.92rem }
 .paging>.circle:last-of-type { order:1 }
 .thumbs { display:flex; gap:7px; align-items:center }
@@ -369,7 +371,7 @@ dialog:not([data-view=gallery]) .paging { display:none }
   .highlight p,.highlight ul { font-size:.92rem }
   .privacy { gap:10px 15px }
   .privacy span { flex-basis:100% }
-  dialog:is([data-view=game],[data-view=app]) {
+  dialog:is([data-view=game],[data-view=app],[data-view=arena]) {
     max-height:100dvh; width:100%; height:100dvh; border-radius:0; border:none;
   }
   .screen iframe,[data-view=game] iframe { height:calc(100dvh - 56px); max-height:none }
@@ -412,7 +414,8 @@ dialog:not([data-view=gallery]) .paging { display:none }
   .copy { padding-inline:15px }
 }
 @media (max-height:520px) {
-  dialog:is([data-view=app],[data-view=game]) { height:100dvh; max-height:100dvh; border:none }
+  dialog:is([data-view=app],[data-view=game],[data-view=arena]) { height:100dvh; max-height:100dvh; border:none }
+  dialog[data-view=arena] { width:100%; border-radius:0 }
   .bar { height:42px }
   .screen iframe,[data-view=game] iframe { height:calc(100dvh - 42px); max-height:none }
 }
