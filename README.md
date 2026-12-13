@@ -17,7 +17,16 @@ In jeder Sprachdatei unter `news` die Texte mit derselben ID ergänzen. Anschlie
 
 ## Vom Playtest zu Google Play
 
-Erst nach der öffentlichen Freigabe in `releases.js` beim betreffenden Spiel `url` durch den bestätigten Google-Play-Link ersetzen und `store` auf `true` setzen. Danach die HTML-Dateien wie oben aktualisieren. Die beiden Spiele zeigen dasselbe Ziel im Titelbereich und auf der jeweiligen Spielkarte. Es gibt keine zeitgesteuerte Umstellung.
+Erst nach der öffentlichen Freigabe in `releases.js` beim betreffenden Spiel `url` durch den bestätigten Google-Play-Link ersetzen und `store` auf `true` setzen. Danach die HTML-Dateien wie oben aktualisieren. Das Ziel gilt auch für das Ende einer Deep-Dive-Runde. Es gibt keine zeitgesteuerte Umstellung.
+
+## Katzenhai im Browser
+
+[Deep Dive](https://stackitvinfo-creator.github.io/deep-dive/) startet die Spielrunde aus Katzenhai 0.1.20 (Android Code 30) mit Godot 4.7.1. Die Strecke verlängert sich während der Runde. Mit dem letzten Herz endet der Tauchgang. Ziehen und die Pfeiltasten steuern Lampi. Bei einem Tabwechsel pausiert das Spiel.
+
+- Erst beim Öffnen werden die Engine und das Spielpaket geladen (zusammen rund 77 MB vor Übertragungskompression). Zum Testen HTTPS oder den lokalen Server oben verwenden. Der Browser braucht WebGL 2. Bei fehlender Unterstützung sind Trailer und Testlink verfügbar.
+- Der Web-Einstieg öffnet direkt Deep Dive. Der Spielstand bleibt im Arbeitsspeicher. Es gibt keine Anmeldung, Käufe, Werbung, Video-Wiederbelebung oder Online-Rangliste. Die russische Seite verwendet im Spiel die englischen Texte.
+- `deep-dive/main.pck` enthält die kompilierten Ressourcen. Das Web-Template läuft ohne Threads. Den zusammengehörigen Satz aus `main.js`, `main.wasm` und beiden Audio-Worklets mit der Godot-Lizenz belassen. Bei einem neuen Export die Dateigrößen in `dive.js` aktualisieren und die Runde bis zum Ende einschließlich Neustart prüfen.
+- Das alte Lesezeichen `/arena/` führt zur Drone-Harvest-Spielkarte.
 
 ## Inhalte
 

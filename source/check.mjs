@@ -24,15 +24,27 @@ for (const [i,file] of pages.entries()) {
   assert.ok(page.includes(`<html lang="${lang}">`));
   assert.doesNotMatch(page,/undefined|\[object Object\]/);
   assert.equal(page.match(/rel="alternate"/g).length,languages.length);
-  assert.doesNotMatch(page,/data-preview="(?:game|arena)"|\/(arena|deep-dive)\//);
-  const previews=[...page.matchAll(/data-preview="app"[^>]+href="([^"]+)"/g)];
-  assert.equal(previews.length,2);
-  for (const [,url] of previews) assert.equal(url,`${lang === 'de' ? './' : '../'}purerecord/index.html?lang=${lang}`);
-  for (const [id,clip] of [['katzenhai','katzenhai-0.1.20'],['drone-harvest','drone-harvest']]) {
-    assert.equal(page.split('data-release="'+id+'"').length,3);
-    assert.equal(page.split('/media/'+clip+'.mp4"').length,3);
-  }
   const copy = JSON.parse(read('source/'+lang+'.json'));
+  assert.doesNotMatch(page,/data-preview="arena"|\/arena\//);
+  const prefix = lang === 'de' ? './' : '../';
+  const previews = [...page.matchAll(/data-preview="([^"]+)" data-title="([^"]+)" href="([^"]+)"/g)];
+  assert.equal(previews.length,4);
+  for (const [type,title,folder] of [['game','Katzenhai · Deep Dive','deep-dive'],['app','PureRecord','purerecord']]) {
+    const links = previews.filter(match => match[1] === type);
+    assert.equal(links.length,2);
+    for (const [, ,label,url] of links) {
+      assert.equal(label,title);
+      assert.equal(url,`${prefix}${folder}/index.html?lang=${lang}`);
+    }
+  }
+  const hero = page.match(/<article class="slide katzenhai"[^>]*>([\s\S]*?)<\/article>/)?.[1];
+  const card = page.match(/<article id="katzenhai"[^>]*>([\s\S]*?)<\/article>/)?.[1];
+  for (const part of [hero,card]) {
+    assert.ok(part?.includes('data-preview="game"') && part.includes(copy.play), 'Missing Deep Dive link in '+file);
+  }
+  assert.ok(hero.includes('/media/katzenhai-0.1.20.mp4"') && card.includes('data-release="katzenhai"'));
+  assert.equal(page.split('data-release="drone-harvest"').length,3);
+  assert.equal(page.split('/media/drone-harvest.mp4"').length,3);
   for (const update of updates) {
     assert.ok(copy.news[update.id]?.title && copy.news[update.id]?.body, update.id+' missing in '+lang);
     assert.ok(page.includes(`id="${update.id}"`) && page.includes(copy.news[update.id].title), 'Missing update in '+file);
@@ -55,7 +67,15 @@ for (const [i,file] of pages.entries()) {
 for (const file of [...pages,'deep-dive/index.html','arena/index.html','purerecord/index.html']) {
   for(const [,ref] of read(file).matchAll(/(?:href|src)="([^"]+)"/g)) checkFile(ref,file);
 }
-for (const file of ['style.css','purerecord/preview.css']) {
+for (const file of ['style.css','purerecord/preview.css','deep-dive/dive.css']) {
   for(const [,ref] of read(file).matchAll(/url\(["']?([^)"']+)/g)) checkFile(ref,file);
+}
+const game = read('deep-dive/dive.js');
+for (const asset of ['dive.css','dive.js','main.js','main.pck','main.wasm','main.audio.worklet.js','main.audio.position.worklet.js','godot-license.txt']) {
+  checkFile(asset,'deep-dive/index.html');
+  if (asset.endsWith('.pck') || asset.endsWith('.wasm')) {
+    const size = statSync(new URL('deep-dive/'+asset,root)).size;
+    assert.ok(size > 0 && game.includes(`'${asset}':${size}`), 'Update download size for '+asset);
+  }
 }
 console.log(`Checked ${pages.length} languages and ${checked.size} local files.`);

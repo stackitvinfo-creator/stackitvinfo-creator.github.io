@@ -37,13 +37,14 @@ function render(lang, t) {
     return `<a class="release ${cls}" href="${target.url}" target="_blank" rel="noopener" data-release="${ids[i]}"><span>${target.store?t.store:t.test}</span>${icon('external')}</a>`;
   }
   function primary(i, cls) {
+    if (i === 0) return `<a class="${cls}" data-preview="game" data-title="Katzenhai · Deep Dive" href="${root}deep-dive/index.html?lang=${lang}">${icon('play')}${t.play}</a>`;
     if (i !== 2) return trailer(i,cls);
     return `<a class="${cls}" data-preview="app" data-title="PureRecord" href="${root}purerecord/index.html?lang=${lang}">${icon('apps')}${t.preview}</a>`;
   }
   function trailer(i,cls) {
     const label=i===2?t.editor:t.video;
     const file=i===0?'katzenhai-0.1.20':ids[i];
-    return `<a class="${cls}" data-video data-title="${names[i]} · ${i===2?t.editor:'Trailer'}" href="/media/${file}.mp4">${icon(i===2?'film':'play')}${label}</a>`;
+    return `<a class="${cls}" data-video data-title="${names[i]} · ${i===2?t.editor:'Trailer'}" href="/media/${file}.mp4">${icon(i===1?'play':'film')}${label}</a>`;
   }
   function gallery(i,cls) {
     return `<a class="${cls}" href="${pictures[i][0]}" data-gallery="${ids[i]}" aria-label="${names[i]} · ${t.gallery}">${icon('gallery')}${t.gallery}</a>`;
@@ -58,7 +59,7 @@ function render(lang, t) {
         <p class="kicker">${icon(i===2?'apps':'games')}${genre[i]}<span></span>Android</p>
         <h2>${titles[i]}</h2>
         <p class="intro">${intro[i]}</p>
-        <div class="actions">${primary(i,'btn primary')}${i===2?trailer(i,'btn secondary'):release(i,'btn secondary')}</div>
+        <div class="actions">${primary(i,'btn primary')}${i===1?release(i,'btn secondary'):trailer(i,'btn secondary')}</div>
       </div>
     </article>`).join('');
   const cards = ids.map((id,i)=>`
@@ -125,9 +126,9 @@ function render(lang, t) {
   <meta property="og:description" content="${t.meta}">
   <meta property="og:image" content="${base}/media/katzenhai-2.webp">
   <link rel="icon" href="/media/katzenhai/lampi-an-froh.webp">
-  <link rel="stylesheet" href="/style.css?v=2">
+  <link rel="stylesheet" href="/style.css?v=3">
   <script defer src="/releases.js"></script>
-  <script defer src="/site.js"></script>
+  <script defer src="/site.js?v=3"></script>
 </head>
 <body id="start" data-store="${t.store}" data-test="${t.test}">
 <header>

@@ -9,6 +9,19 @@
     link.href = target.url;
     link.querySelector('span').textContent = document.body.dataset[target.store ? 'store' : 'test'];
   }
+  // Godot fetches its WebAssembly and game data over HTTP. A local checkout
+  // keeps the trailer and playtest available without contacting a game server.
+  if (location.protocol === 'file:' && find('[data-preview="game"]')) {
+    const trailer = find('.katzenhai [data-video]');
+    const release = find('#katzenhai [data-release]').cloneNode(true);
+    release.classList.add('btn','secondary');
+    for (const link of all('[data-preview="game"]')) {
+      const local = trailer.cloneNode(true);
+      local.className = link.className;
+      link.replaceWith(local);
+    }
+    trailer.replaceWith(release);
+  }
   const now = new Date();
   if (now.getMonth() === 11 && now.getDate() <= 27) {
     for (const image of all('.port')) image.setAttribute('href',image.getAttribute('href').replace('hafen.webp','hafen-winter.webp'));
