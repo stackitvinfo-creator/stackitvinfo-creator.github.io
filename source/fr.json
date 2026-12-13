@@ -12,6 +12,13 @@
   "video": "Voir la bande-annonce",
   "studio": "Moi, c’est Marcel. Je crée des jeux et des applis Android après le travail.",
   "news": {
+    "katzenhai-0-1-21": {
+      "introLink": "Nouveau tutoriel",
+      "title": "Ta première plongée avec Mio",
+      "body": "Dans le nouveau tutoriel, Mio te montre comment guider Lampi entre les piquants et attraper les poissons lumineux en remontant.",
+      "more": "Comment revoir les astuces de Mio ?",
+      "path": "Réglages → Astuces de Mio → Revoir les astuces"
+    },
     "katzenhai-0-1-20": {
       "title": "Deux nouveaux boss à 500 mètres",
       "body": "Le Roi Tranchant t’attend dans l’océan et Madame Phalène dans la Mer de nuages. Ta première victoire contre chacun te rapporte 20 perles.",

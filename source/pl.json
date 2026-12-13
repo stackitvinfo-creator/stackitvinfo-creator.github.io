@@ -12,6 +12,13 @@
   "video": "Obejrzyj zwiastun",
   "studio": "Mam na imię Marcel. Po pracy tworzę gry i aplikacje na Androida.",
   "news": {
+    "katzenhai-0-1-21": {
+      "introLink": "Nowy samouczek",
+      "title": "Pierwsze nurkowanie z Mio",
+      "body": "W nowym samouczku Mio pokaże ci, jak sterować Lampi, omijać kolce i łapać świecące ryby w drodze na powierzchnię.",
+      "more": "Jak ponownie wyświetlić porady Mio?",
+      "path": "Ustawienia → Porady Mio → Powtórz porady"
+    },
     "katzenhai-0-1-20": {
       "title": "Dwaj nowi bossowie na 500 metrach",
       "body": "W morzu czeka Król Kant, a w Morzu Chmur Pani Ćma. Za pierwsze zwycięstwo nad każdym z nich dostaniesz 20 pereł.",

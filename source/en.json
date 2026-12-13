@@ -12,6 +12,13 @@
   "video": "Watch trailer",
   "studio": "I’m Marcel. I make Android games and apps after work.",
   "news": {
+    "katzenhai-0-1-21": {
+      "introLink": "New tutorial",
+      "title": "Your first dive with Mio",
+      "body": "In the new tutorial, Mio shows you how to steer Lampi past the spikes and catch glowing fish on the way back up.",
+      "more": "How do I replay Mio’s tips?",
+      "path": "Settings → Mio’s tips → Replay tips"
+    },
     "katzenhai-0-1-20": {
       "title": "Two new bosses at 500 metres",
       "body": "King Edge awaits in the ocean and Madame Moth in the Sea of Clouds. The first victory over each boss earns you 20 pearls.",

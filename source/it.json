@@ -12,6 +12,13 @@
   "video": "Guarda il trailer",
   "studio": "Sono Marcel. Dopo il lavoro sviluppo giochi e app per Android.",
   "news": {
+    "katzenhai-0-1-21": {
+      "introLink": "Nuovo tutorial",
+      "title": "La tua prima immersione con Mio",
+      "body": "Nel nuovo tutorial Mio ti mostra come guidare Lampi tra le spine e catturare i pesci luminosi mentre risali.",
+      "more": "Come posso rivedere i consigli di Mio?",
+      "path": "Impostazioni → Consigli di Mio → Rivedi i consigli"
+    },
     "katzenhai-0-1-20": {
       "title": "Due nuovi boss a 500 metri",
       "body": "Re Spigolo ti aspetta in mare e la Signora Falena nel Mare di nuvole. La prima vittoria contro ciascuno vale 20 perle.",

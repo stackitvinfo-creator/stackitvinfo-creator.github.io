@@ -1,5 +1,12 @@
 [
   {
+    "id": "katzenhai-0-1-21",
+    "game": "katzenhai",
+    "version": "0.1.21",
+    "date": "2026-12-13",
+    "screens": ["katzenhai-mio-abtauchen.png", "katzenhai-mio-auftauchen.png"]
+  },
+  {
     "id": "katzenhai-0-1-20",
     "game": "katzenhai",
     "version": "0.1.20",

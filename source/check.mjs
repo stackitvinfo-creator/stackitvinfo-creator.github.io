@@ -48,9 +48,19 @@ for (const [i,file] of pages.entries()) {
   for (const update of updates) {
     assert.ok(copy.news[update.id]?.title && copy.news[update.id]?.body, update.id+' missing in '+lang);
     assert.ok(page.includes(`id="${update.id}"`) && page.includes(copy.news[update.id].title), 'Missing update in '+file);
-    const url = update.video+'.mp4'+(update.start?'#t='+update.start:'');
-    assert.ok(page.includes('/media/'+url+'"'), 'Missing clip in '+file);
     assert.ok(['katzenhai','drone-harvest'].includes(update.game));
+    if (update.screens) {
+      const item = copy.news[update.id];
+      assert.equal(update.screens.length,2);
+      assert.ok(item.path && page.includes(item.path) && page.includes(item.more));
+      assert.ok(page.includes(`data-gallery="${update.id}"`) && page.includes(`data-pictures="${update.screens.map(name=>prefix+'media/'+name).join(' ')}"`));
+      if (updates.find(entry => entry.game === update.game) === update && item.introLink) {
+        assert.ok(hero.includes(`href="#${update.id}"`) && hero.includes(item.introLink));
+      }
+    } else {
+      const url = update.video+'.mp4'+(update.start?'#t='+update.start:'');
+      assert.ok(page.includes('/media/'+url+'"'), 'Missing clip in '+file);
+    }
   }
   assert.ok(page.includes('class="release viewer-store" href="'+globalThis.releases.purerecord.url+'"'));
   for (const [id,target] of Object.entries(globalThis.releases)) {

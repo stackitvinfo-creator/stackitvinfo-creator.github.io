@@ -11,7 +11,9 @@ Die [Studioseite](https://stackitvinfo-creator.github.io/) läuft als statische 
 
 ## Spielupdates
 
-Neue Beiträge oben in `source/updates.json` eintragen. Zu jedem Eintrag gehören eine eindeutige ID, das Spiel, das Beitragsdatum und ein Video aus `media/`. Für die kompakte Ansicht den Eintrag mit Vorschaubild, Laufzeit und X-Beitrag als Vorlage nehmen. Für ein großes Update gibt es die Variante mit zwei Spielgrafiken, Versionsnummer und Startzeit im Trailer in Sekunden.
+Neue Beiträge oben in `source/updates.json` eintragen. Zu jedem Eintrag gehören eine eindeutige ID, das Spiel und das Beitragsdatum. Für die kompakte Ansicht den Eintrag mit Vorschaubild, Laufzeit und X-Beitrag als Vorlage nehmen. Für ein großes Update gibt es die Variante mit zwei Spielgrafiken, Versionsnummer und Startzeit im Trailer in Sekunden.
+
+Für eine Galerie enthält `screens` zwei Dateinamen aus `media/`. Die Vorlage `katzenhai-0-1-21` zeigt die beiden Android-Aufnahmen von Mios Tipps beim Abtauchen und auf dem Rückweg. Der Menüpfad unter `path` lässt sich aufklappen. Ein optionaler `introLink` beim neuesten Beitrag eines Spiels verlinkt diesen oben im Titelbereich.
 
 In jeder Sprachdatei unter `news` die Texte mit derselben ID ergänzen. Anschließend die HTML-Dateien neu erzeugen und prüfen. Ein direkter Verweis auf einen Beitrag ist über seine ID möglich, etwa `#katzenhai-0-1-20`.
 

@@ -12,6 +12,13 @@
   "video": "Trailer ansehen",
   "studio": "Ich bin Marcel. Nach Feierabend entwickle ich unter dem Namen MK Forge Games Spiele und Apps für Android.",
   "news": {
+    "katzenhai-0-1-21": {
+      "introLink": "Neues Tutorial",
+      "title": "Dein erster Tauchgang mit Mio",
+      "body": "Im neuen Tutorial zeigt dir Mio, wie du Lampi an den Stacheln vorbeilenkst und auf dem Rückweg leuchtende Fische fängst.",
+      "more": "Wie kann ich Mios Tipps wiederholen?",
+      "path": "Einstellungen → Mios Tipps → Tipps wiederholen"
+    },
     "katzenhai-0-1-20": {
       "title": "Zwei neue Gegner bei 500 Metern",
       "body": "Im Meer wartet König Kante, im Wolkenmeer Madame Motte. Für den ersten Sieg über jeden der beiden bekommst du 20 Perlen.",

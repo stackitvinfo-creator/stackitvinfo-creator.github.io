@@ -52,11 +52,17 @@ function render(lang, t) {
   function directions(type){
     return ['previous','next'].map(key=>`<button class="circle" type="button" aria-label="${t[key]}" data-${type}="${key==='next'?1:-1}">${icon(key)}</button>`).join('');
   }
+  function kicker(id,i) {
+    const latest = updates.find(update => update.game === id);
+    const link = latest && t.news[latest.id].introLink;
+    if (link) return `<a class="kicker news-link" href="#${latest.id}">${icon('games')}Android<span></span>${link}${icon('down')}</a>`;
+    return `<p class="kicker">${icon(i===2?'apps':'games')}${genre[i]}<span></span>Android</p>`;
+  }
   const slides = ids.map((id,i)=>`
     <article class="slide ${id}" aria-label="${names[i]}"${i?' hidden':''}>
       <div class="scene">${visual[i]}</div>
       <div class="wrap pitch">
-        <p class="kicker">${icon(i===2?'apps':'games')}${genre[i]}<span></span>Android</p>
+        ${kicker(id,i)}
         <h2>${titles[i]}</h2>
         <p class="intro">${intro[i]}</p>
         <div class="actions">${primary(i,'btn primary')}${i===1?release(i,'btn secondary'):trailer(i,'btn secondary')}</div>
@@ -79,23 +85,29 @@ function render(lang, t) {
     const name = names[ids.indexOf(update.game)];
     const date = new Intl.DateTimeFormat(lang,{dateStyle:'medium',timeZone:'UTC'}).format(new Date(update.date));
     const time = `<time datetime="${update.date}">${date}</time>`;
-    const video = `/media/${update.video}.mp4${update.start ? '#t='+update.start : ''}`;
-    if (update.art) {
+    const video = update.video && `/media/${update.video}.mp4${update.start ? '#t='+update.start : ''}`;
+    if (update.art || update.screens) {
+      const photos = update.screens?.map(file => '/media/'+file);
+      const media = photos ? `
+        <a class="update-art stills" data-gallery="${update.id}" data-title="${name} · ${t.gallery}" href="${photos[0]}">
+          <div>${photos.map(src=>`<img loading="lazy" alt="" src="${src}">`).join('')}</div>
+          <span>${icon('gallery')}${t.gallery}</span>
+        </a>` : `
+        <a class="update-art" data-video data-title="${name} · ${item.title}" href="${video}">
+          <div>${update.art.map(src=>`<img loading="lazy" alt="" src="/media/${src}.webp">`).join('')}</div>
+          <span>${icon('play')}${item.watch}</span>
+        </a>`;
       return `
-      <article class="highlight" id="${update.id}">
+      <article class="highlight" id="${update.id}"${photos ? ` data-pictures="${photos.join(' ')}"` : ''}>
         <div class="update-copy">
           <div class="byline"><span>${name} · Android ${update.version}</span>${time}</div>
           <h3>${item.title}</h3>
           <p>${item.body}</p>
-        </div>
-        <a class="update-art" data-video data-title="${name} · ${item.title}" href="${video}">
-          <div>${update.art.map(src=>`<img loading="lazy" alt="" src="/media/${src}.webp">`).join('')}</div>
-          <span>${icon('play')}${item.watch}</span>
-        </a>
+        </div>${media}
         <div class="update-actions">
           <details>
             <summary>${item.more}${icon('down')}</summary>
-            <ul>${item.notes.map(note=>`<li>${note}</li>`).join('')}</ul>
+            ${item.path ? `<p class="settings-path">${item.path}</p>` : `<ul>${item.notes.map(note=>`<li>${note}</li>`).join('')}</ul>`}
           </details>
         </div>
       </article>`;
@@ -126,7 +138,7 @@ function render(lang, t) {
   <meta property="og:description" content="${t.meta}">
   <meta property="og:image" content="${base}/media/katzenhai-2.webp">
   <link rel="icon" href="/media/katzenhai/lampi-an-froh.webp">
-  <link rel="stylesheet" href="/style.css?v=3">
+  <link rel="stylesheet" href="/style.css?v=4">
   <script defer src="/releases.js"></script>
   <script defer src="/site.js?v=3"></script>
 </head>
