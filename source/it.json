@@ -2,7 +2,7 @@
   "title": "MK Forge Games | Giochi indie e app Android",
   "nav": "Navigazione principale",
   "projects": "Giochi e app",
-  "press": "Novità dallo studio",
+  "press": "Aggiornamenti dei giochi",
   "lang": "Lingua: Italiano",
   "privacy": "Informativa sulla privacy",
   "close": "Chiudi",
@@ -11,20 +11,30 @@
   "store": "Su Google Play",
   "video": "Guarda il trailer",
   "studio": "Sono Marcel. Dopo il lavoro sviluppo giochi e app per Android.",
-  "news": [
-    {
+  "news": {
+    "katzenhai-0-1-20": {
+      "title": "Due nuovi boss a 500 metri",
+      "body": "Re Spigolo ti aspetta in mare e la Signora Falena nel Mare di nuvole. La prima vittoria contro ciascuno vale 20 perle.",
+      "watch": "Guarda nel trailer",
+      "more": "Altre novità",
+      "notes": [
+        "Un brezel, un biscotto o una zampa sopra i tetti indicano una missione giornaliera. Tocca il simbolo per aprirla.",
+        "In Deep Dive, cattura un pesce cuore quando hai già cinque cuori e ne avrai un sesto per questa partita."
+      ]
+    },
+    "katzenhai-winter": {
       "title": "L’inverno in Katzenhai",
       "body": "Neve negli abissi, un acquario di carta e tre nuovi mondi tra le nuvole.",
       "link": "Post su X",
       "watch": "Guarda il video"
     },
-    {
+    "drone-harvest-nora": {
       "title": "Il tutorial: prima e dopo",
       "body": "Dopo i primi riscontri del playtest, Nora mostra i suggerimenti proprio dove servono.",
       "link": "Post su X",
       "watch": "Guarda il confronto"
     }
-  ],
+  },
   "home": "Home",
   "shortNews": "Novità",
   "about": "Studio",

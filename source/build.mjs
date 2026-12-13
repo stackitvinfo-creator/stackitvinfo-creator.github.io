@@ -9,8 +9,7 @@ const path = lang => lang === 'de' ? '/' : `/${lang}/`;
 const ids = ['katzenhai','drone-harvest','purerecord'];
 const names = ['Katzenhai','Drone Harvest','PureRecord'];
 const social = 'https://x.com/Stacki91';
-const posts = ['2130765885258264749','2130749412507083259'];
-const clips = ['katzenhai','drone-harvest-tutorial'];
+const updates = JSON.parse(readFileSync(new URL('./updates.json',import.meta.url),'utf8'));
 const mark = `<span aria-hidden="true" class="record-mark"><i></i></span>`;
 const logo = `<a class="brand" href="#start"><img src="/media/mk-forge-games.webp" alt="MK Forge Games" width="640" height="360"></a>`;
 
@@ -75,16 +74,43 @@ function render(lang, t) {
           <div class="links">${preview(i,'play-link')}${i===1?trailer(1,'more'):release(i)}</div>
         </div>
       </article>`).join('');
-  const news = t.news.map((item,i)=>`
-      <article class="update">
-        <a class="clip" data-video href="/media/${clips[i]}.mp4" data-title="${t.archive} · ${item.title}" aria-label="${item.watch}">
-          <img loading="lazy" alt="" src="${pictures[i][i?0:1]}">
-          <span>${icon('play')} ${i?'0:22':'1:01'}</span>
+  const news = updates.map(update => {
+    const item = t.news[update.id];
+    const name = names[ids.indexOf(update.game)];
+    const date = new Intl.DateTimeFormat(lang,{dateStyle:'medium',timeZone:'UTC'}).format(new Date(update.date));
+    const time = `<time datetime="${update.date}">${date}</time>`;
+    const video = `/media/${update.video}.mp4${update.start ? '#t='+update.start : ''}`;
+    if (update.art) {
+      return `
+      <article class="highlight" id="${update.id}">
+        <div class="update-copy">
+          <div class="byline"><span>${name} · Android ${update.version}</span>${time}</div>
+          <h3>${item.title}</h3>
+          <p>${item.body}</p>
+        </div>
+        <a class="update-art" data-video data-title="${name} · ${item.title}" href="${video}">
+          <div>${update.art.map(src=>`<img loading="lazy" alt="" src="/media/${src}.webp">`).join('')}</div>
+          <span>${icon('play')}${item.watch}</span>
         </a>
-        <div><small>${names[i]} · <time datetime="2026-12-09">09.12.2026</time></small>
+        <div class="update-actions">
+          <details>
+            <summary>${item.more}${icon('down')}</summary>
+            <ul>${item.notes.map(note=>`<li>${note}</li>`).join('')}</ul>
+          </details>
+        </div>
+      </article>`;
+    }
+    return `
+      <article class="update" id="${update.id}">
+        <a class="clip" data-video href="${video}" data-title="${t.archive} · ${item.title}" aria-label="${item.watch}">
+          <img loading="lazy" alt="" src="/media/${update.poster}.webp">
+          <span>${icon('play')} ${update.duration}</span>
+        </a>
+        <div><small>${name} · ${time}</small>
         <h3>${item.title}</h3><p>${item.body}</p>
-        <a href="${social}/status/${posts[i]}" target="_blank" rel="noopener">${item.link} ${icon('external')}</a></div>
-      </article>`).join('');
+        <a href="${social}/status/${update.post}" target="_blank" rel="noopener">${item.link} ${icon('external')}</a></div>
+      </article>`;
+  }).join('');
 
   return `<!doctype html>
 <html lang="${lang}">
@@ -165,7 +191,7 @@ function render(lang, t) {
   <a href="#start">${t.back}${icon('up')}</a>
 </footer>
 <dialog id="viewer" aria-labelledby="caption">
-  <div class="bar"><h2 id="caption"></h2><button class="circle" autofocus aria-label="${t.close}">${icon('close')}</button></div>
+  <div class="bar"><h2 id="caption"></h2>${release(2,'viewer-store')}<button class="circle" autofocus aria-label="${t.close}">${icon('close')}</button></div>
   <div class="screen"></div>
   <div class="paging">${directions('page')}<div class="thumbs"></div><output></output></div>
 </dialog>

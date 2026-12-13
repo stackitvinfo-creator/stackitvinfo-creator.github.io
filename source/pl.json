@@ -2,7 +2,7 @@
   "title": "MK Forge Games | Gry indie i aplikacje na Androida",
   "nav": "Menu główne",
   "projects": "Gry i aplikacje",
-  "press": "Nowości ze studia",
+  "press": "Aktualizacje gier",
   "lang": "Język: Polski",
   "privacy": "Polityka prywatności",
   "close": "Zamknij",
@@ -11,20 +11,30 @@
   "store": "W Google Play",
   "video": "Obejrzyj zwiastun",
   "studio": "Mam na imię Marcel. Po pracy tworzę gry i aplikacje na Androida.",
-  "news": [
-    {
+  "news": {
+    "katzenhai-0-1-20": {
+      "title": "Dwaj nowi bossowie na 500 metrach",
+      "body": "W morzu czeka Król Kant, a w Morzu Chmur Pani Ćma. Za pierwsze zwycięstwo nad każdym z nich dostaniesz 20 pereł.",
+      "watch": "Zobacz w zwiastunie",
+      "more": "Co jeszcze się zmieniło?",
+      "notes": [
+        "Precel, ciastko i łapka nad dachami oznaczają zadania dnia. Dotknij symbolu, aby otworzyć zadanie.",
+        "Jeśli w trybie Deep Dive masz pięć serc i złowisz rybkę z sercem, otrzymasz szóste serce na tę rundę."
+      ]
+    },
+    "katzenhai-winter": {
       "title": "Zima w Katzenhai",
       "body": "Śnieg w morskich głębinach, papierowe akwarium i trzy nowe światy w chmurach.",
       "link": "Post na X",
       "watch": "Obejrzyj film"
     },
-    {
+    "drone-harvest-nora": {
       "title": "Samouczek: przed i po",
       "body": "Po pierwszych uwagach z testów Nora wyświetla podpowiedzi dokładnie tam, gdzie ich potrzebujesz.",
       "link": "Post na X",
       "watch": "Zobacz porównanie"
     }
-  ],
+  },
   "home": "Start",
   "shortNews": "Nowości",
   "about": "Studio",

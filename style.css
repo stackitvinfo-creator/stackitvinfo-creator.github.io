@@ -174,8 +174,44 @@ h3 { font-size:clamp(1.35rem,1.8vw,1.65rem); line-height:1.24; letter-spacing:-.
 .links a { min-height:30px; gap:7px }
 .play-link,.update>div a,#studio a { color:var(--hot) }
 .links a:hover,.update>div a:hover,#studio a:hover { color:#ffcd93 }
-.news { padding:0 0 64px }
+.news { padding:0 0 64px; scroll-margin-top:24px }
 .news-grid { display:grid; grid-template-columns:1fr 1fr; gap:34px }
+.highlight {
+  display:grid; grid-template-columns:1.13fr 1fr; grid-template-rows:auto auto;
+  grid-column:1/-1; border-radius:20px; overflow:hidden; position:relative; isolation:isolate;
+  border:1px solid #e8c1ff29; background:#161927; scroll-margin-top:24px;
+}
+.highlight::before {
+  content:""; position:absolute; inset:0; z-index:-1;
+  background:linear-gradient(90deg,#141925 18%,#161926de 40%,transparent 80%),
+    radial-gradient(ellipse at 78% 12%,#bc80e082,transparent 58%),
+    radial-gradient(ellipse at 67% 81%,#ff935e77,transparent 49%),
+    linear-gradient(#2c114acf,#191431cf),url(./deep-dive/art/hafen.webp) 100% 20% / 660px auto;
+}
+.update-copy,.update-actions { padding-inline:clamp(22px,3vw,46px) 8px }
+.update-copy { padding-top:32px; align-self:end }
+.byline { display:flex; flex-wrap:wrap; align-items:center; gap:6px 15px; font-size:.8rem; font-weight:700; color:#b8c2d2 }
+.byline span { color:#ffc07e }
+.highlight h3 { margin-top:12px; font-size:clamp(1.48rem,2.1vw,2rem); text-wrap:balance }
+.highlight p,.highlight ul { max-width:52ch; color:#d5dce7; font-size:1rem; line-height:1.6 }
+.highlight p { margin-top:10px }
+.update-actions { padding-block:8px 26px; align-self:start }
+.highlight summary { width:fit-content; color:var(--hot); font-size:.9rem; line-height:1.35; min-height:44px; height:auto }
+.highlight summary:hover { color:#ffcf99 }
+.highlight ul { padding:3px 0 0 19px; font-size:.935rem }
+.highlight li::marker { color:var(--hot) }
+.highlight li+li { margin-top:8px }
+.update-art { grid-column:2; grid-row:1/3; flex-direction:column; padding:16px 6% 22px 0; gap:0 }
+.update-art div { position:relative; width:min(100%,520px); aspect-ratio:2.55 }
+.update-art img { position:absolute; width:56%; filter:drop-shadow(0 10px 12px #0a031d66); transition:transform .35s }
+.update-art img:first-child { left:0; bottom:2%; transform:rotate(8deg) }
+.update-art img+img { right:0; top:0; transform:scaleX(-1) rotate(7deg) }
+.update-art:hover img:first-child { transform:translateX(6px) rotate(5deg) }
+.update-art:hover img+img { transform:translateX(-6px) scaleX(-1) rotate(4deg) }
+.update-art:focus-visible { outline-offset:-6px }
+.update-art span { display:inline-flex; align-items:center; gap:9px; font-size:.87rem; font-weight:750;
+  padding:10px 17px; border-radius:24px; border:1px solid #ffffff50; background:#0b0c1db8; z-index:1 }
+.update-art span .icon { width:14px; color:var(--hot) }
 .update { display:grid; grid-template-columns:32% auto; align-items:center; gap:21px }
 .update small { font-size:.78rem; font-weight:700; color:var(--muted) }
 .update h3 { margin-top:5px; font-size:1.23rem }
@@ -197,7 +233,10 @@ dialog { width:min(1070px,95vw); max-width:none; max-height:96dvh; background:#0
 dialog::backdrop { background:#020509dd; backdrop-filter:blur(8px) }
 .bar { height:56px; padding:0 10px 0 19px; gap:12px }
 .bar h2 { font-size:1rem; letter-spacing:-.015em }
-.bar button { width:38px; height:38px; border:0; background:#ffffff12 }
+.bar button { flex:none; width:38px; height:38px; border:0; background:#ffffff12 }
+.viewer-store { display:none; margin-left:auto; color:var(--hot); font-size:.85rem; font-weight:800; min-height:42px }
+[data-view=app] .viewer-store { display:inline-flex }
+.viewer-store:hover { color:#ffcf99 }
 .screen { width:100%; display:grid; place-items:center; overflow:hidden; background:#04090f }
 .screen video,.screen iframe,.screen img { width:100%; display:block; border:none; min-width:0; object-fit:contain; max-height:calc(96dvh - 60px) }
 .screen img { height:min(72dvh,780px); max-height:calc(96dvh - 140px); touch-action:pan-y pinch-zoom }
@@ -316,6 +355,18 @@ dialog:not([data-view=gallery]) .paging { display:none }
   .copy p { margin-bottom:15px }
   .links { margin-top:auto }
   .news { padding-bottom:40px }
+  .highlight { grid-template-columns:1fr; grid-template-rows:auto; border-radius:16px }
+  .highlight::before { background:linear-gradient(#15192703,#161927 250px),
+    radial-gradient(ellipse 75% 205px at 70% 20px,#ae7fd799,transparent),
+    radial-gradient(ellipse 74% 146px at 33% 154px,#ff905f8f,transparent),
+    linear-gradient(#2c114acf,#191431cf),url(./deep-dive/art/hafen.webp) top center / 600px auto }
+  .update-art { grid-area:1/1; padding:12px 15px 0 }
+  .update-art div { width:min(100%,430px) }
+  .update-art span { padding:9px 14px; font-size:.81rem }
+  .update-copy,.update-actions { padding-inline:20px }
+  .update-copy { padding-top:22px }
+  .update-actions { padding-block:6px 12px }
+  .highlight p,.highlight ul { font-size:.92rem }
   .privacy { gap:10px 15px }
   .privacy span { flex-basis:100% }
   dialog:is([data-view=game],[data-view=app]) {
@@ -344,6 +395,8 @@ dialog:not([data-view=gallery]) .paging { display:none }
   .bar h2 { font-size:.87rem }
 }
 @media (max-width:400px) {
+  .bar { padding-left:12px; gap:7px }
+  .viewer-store { font-size:.77rem }
   .actions { gap:7px }
   .actions .btn { font-size:.8rem; padding-inline:11px }
   .intro { font-size:.91rem }

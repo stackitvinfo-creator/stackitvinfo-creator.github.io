@@ -2,7 +2,7 @@
   "title": "MK Forge Games | Jeux indépendants et applis Android",
   "nav": "Navigation principale",
   "projects": "Jeux et applis",
-  "press": "Du nouveau à l’atelier",
+  "press": "Mises à jour des jeux",
   "lang": "Langue: Français",
   "privacy": "Politique de confidentialité",
   "close": "Fermer",
@@ -11,20 +11,30 @@
   "store": "Sur Google Play",
   "video": "Voir la bande-annonce",
   "studio": "Moi, c’est Marcel. Je crée des jeux et des applis Android après le travail.",
-  "news": [
-    {
+  "news": {
+    "katzenhai-0-1-20": {
+      "title": "Deux nouveaux boss à 500 mètres",
+      "body": "Le Roi Tranchant t’attend dans l’océan et Madame Phalène dans la Mer de nuages. Ta première victoire contre chacun te rapporte 20 perles.",
+      "watch": "Voir dans la bande-annonce",
+      "more": "Quoi d’autre ?",
+      "notes": [
+        "Un bretzel, un biscuit ou une patte au-dessus des toits indique une mission du jour. Touche le symbole pour l’ouvrir.",
+        "Dans Deep Dive, si tu as déjà cinq cœurs, attrape un poisson-cœur pour obtenir un sixième cœur pour cette partie."
+      ]
+    },
+    "katzenhai-winter": {
       "title": "L’hiver dans Katzenhai",
       "body": "De la neige dans les abysses, un aquarium en papier et trois nouveaux mondes dans le ciel.",
       "link": "Publication sur X",
       "watch": "Voir la vidéo"
     },
-    {
+    "drone-harvest-nora": {
       "title": "Le tutoriel : avant et après",
       "body": "Suite aux premiers retours du test, Nora affiche les indications là où tu en as besoin.",
       "link": "Publication sur X",
       "watch": "Voir la comparaison"
     }
-  ],
+  },
   "home": "Accueil",
   "shortNews": "Actus",
   "about": "Studio",

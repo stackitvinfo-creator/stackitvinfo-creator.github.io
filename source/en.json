@@ -2,7 +2,7 @@
   "title": "MK Forge Games | Indie Games &amp; Android Apps",
   "nav": "Main navigation",
   "projects": "Games &amp; Apps",
-  "press": "Studio updates",
+  "press": "Game updates",
   "lang": "Language: English",
   "privacy": "Privacy policy",
   "close": "Close",
@@ -11,22 +11,32 @@
   "store": "Get it on Google Play",
   "video": "Watch trailer",
   "studio": "I’m Marcel. I make Android games and apps after work.",
-  "news": [
-    {
+  "news": {
+    "katzenhai-0-1-20": {
+      "title": "Two new bosses at 500 metres",
+      "body": "King Edge awaits in the ocean and Madame Moth in the Sea of Clouds. The first victory over each boss earns you 20 pearls.",
+      "watch": "Watch in the trailer",
+      "more": "What else is new?",
+      "notes": [
+        "Look for a pretzel, cookie or paw above the rooftops. Tap the symbol to jump to a daily task.",
+        "Catch a heart fish with five full hearts in Deep Dive to earn a sixth heart for that run."
+      ]
+    },
+    "katzenhai-winter": {
       "title": "Winter in Katzenhai",
       "body": "Snow in the deep sea, a paper aquarium, and three new worlds in the sky.",
       "link": "Post on X",
       "watch": "Watch the winter clip"
     },
-    {
+    "drone-harvest-nora": {
       "title": "The tutorial, before and after",
       "body": "After the first playtest feedback, Nora now shows you what to do right where you need it.",
       "link": "Post on X",
       "watch": "Watch the comparison"
     }
-  ],
+  },
   "home": "Home",
-  "shortNews": "News",
+  "shortNews": "Updates",
   "about": "Studio",
   "all": "All",
   "games": "Games",

@@ -2,7 +2,7 @@
   "title": "MK Forge Games | Indie-Spiele &amp; Android-Apps",
   "nav": "Hauptnavigation",
   "projects": "Spiele &amp; Apps",
-  "press": "Neuigkeiten",
+  "press": "Spielupdates",
   "lang": "Sprache: Deutsch",
   "privacy": "Datenschutzerklärung",
   "close": "Schließen",
@@ -11,22 +11,32 @@
   "store": "Auf Google Play",
   "video": "Trailer ansehen",
   "studio": "Ich bin Marcel. Nach Feierabend entwickle ich unter dem Namen MK Forge Games Spiele und Apps für Android.",
-  "news": [
-    {
+  "news": {
+    "katzenhai-0-1-20": {
+      "title": "Zwei neue Gegner bei 500 Metern",
+      "body": "Im Meer wartet König Kante, im Wolkenmeer Madame Motte. Für den ersten Sieg über jeden der beiden bekommst du 20 Perlen.",
+      "watch": "Im Trailer ansehen",
+      "more": "Was ist noch neu?",
+      "notes": [
+        "Brezel, Keks und Pfote zeigen dir über den Dächern, wo eine Tagesaufgabe wartet. Tippe auf das Zeichen, um sie zu öffnen.",
+        "Fängst du im Deep Dive mit fünf Herzen einen Herzfisch, bekommst du für diese Runde ein sechstes Herz."
+      ]
+    },
+    "katzenhai-winter": {
       "title": "Winter in Katzenhai",
       "body": "Schnee in der Tiefsee, ein Papier-Aquarium und drei neue Himmelswelten.",
       "link": "Beitrag auf X",
       "watch": "Winterclip ansehen"
     },
-    {
+    "drone-harvest-nora": {
       "title": "Das Tutorial im Vorher-Nachher-Vergleich",
       "body": "Nach dem ersten Playtest-Feedback zeigt Nora die Hinweise direkt dort, wo du sie brauchst.",
       "link": "Beitrag auf X",
       "watch": "Vergleich ansehen"
     }
-  ],
+  },
   "home": "Start",
-  "shortNews": "News",
+  "shortNews": "Updates",
   "about": "Studio",
   "all": "Alle",
   "games": "Spiele",
