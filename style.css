@@ -75,7 +75,7 @@ summary .down { width:14px }
 .scene { z-index:-1; overflow:hidden; pointer-events:none; user-select:none }
 .katzenhai .scene { background:linear-gradient(#03313f 0%,#08505c 64%,#043e49 74%,#0d353c 75%) }
 .katzenhai .scene::before {
-  content:""; background:url(./deep-dive/art/hafen.webp) 0 17% / auto 240%; opacity:.53;
+  content:""; background:url(./media/katzenhai/hafen.webp) 0 17% / auto 240%; opacity:.53;
   mask-image:linear-gradient(90deg,black 15%,transparent 70%);
 }
 .harbor { position:absolute; height:100%; right:0; bottom:0; overflow:visible }
@@ -161,7 +161,7 @@ h2 { font-size:clamp(1.85rem,2.6vw,2.5rem); line-height:1.2; letter-spacing:-.04
 .cover .count,.clip span { position:absolute; z-index:1; right:13px; bottom:13px; display:flex; gap:7px; align-items:center; background:#07111fd4; border:1px solid #ffffff33; padding:5px 10px; font-size:.8rem; font-weight:800; border-radius:8px }
 .cover .record-mark { position:absolute; right:16%; bottom:24%; font-size:clamp(42px,5vw,75px); transform:rotate(9deg); z-index:1 }
 .ocean { position:absolute; inset:0; background:radial-gradient(circle at 54% 37%,#4fa59c,#0d525e 74%) }
-.ocean::before { content:""; position:absolute; inset:0; background:url(./deep-dive/art/bucht-vorne.webp) center 22%/cover, url(./deep-dive/art/bucht-mitte.webp) center 20%/cover }
+.ocean::before { content:""; position:absolute; inset:0; background:url(./media/katzenhai/bucht-vorne.webp) center 22%/cover, url(./media/katzenhai/bucht-mitte.webp) center 20%/cover }
 .ocean img { position:absolute; filter:drop-shadow(0 0 12px #ffb72c7a) }
 .ocean .lamp { width:33%; left:33%; top:21% }
 .ocean::after { content:""; width:1px; background:#fff6d8; height:25%; position:absolute; top:0; left:49.6% }
@@ -186,7 +186,7 @@ h3 { font-size:clamp(1.35rem,1.8vw,1.65rem); line-height:1.24; letter-spacing:-.
   background:linear-gradient(90deg,#141925 18%,#161926de 40%,transparent 80%),
     radial-gradient(ellipse at 78% 12%,#bc80e082,transparent 58%),
     radial-gradient(ellipse at 67% 81%,#ff935e77,transparent 49%),
-    linear-gradient(#2c114acf,#191431cf),url(./deep-dive/art/hafen.webp) 100% 20% / 660px auto;
+    linear-gradient(#2c114acf,#191431cf),url(./media/katzenhai/hafen.webp) 100% 20% / 660px auto;
 }
 .update-copy,.update-actions { padding-inline:clamp(22px,3vw,46px) 8px }
 .update-copy { padding-top:32px; align-self:end }
@@ -242,12 +242,8 @@ dialog::backdrop { background:#020509dd; backdrop-filter:blur(8px) }
 .screen img { height:min(72dvh,780px); max-height:calc(96dvh - 140px); touch-action:pan-y pinch-zoom }
 dialog[data-view=gallery]:not(.landscape) { width:min(95vw,570px) }
 .landscape .screen img { height:auto; aspect-ratio:7/3 }
-dialog[data-view=game] { width:min(94vw,max(380px,47dvh)) }
-dialog[data-view=arena] { width:min(96vw,1282px); overflow:hidden }
 dialog[data-view=app] { width:min(96vw,820px) }
 .screen iframe { height:min(80dvh,800px) }
-[data-view=game] iframe { height:min(96dvh - 60px,920px) }
-[data-view=arena] iframe { height:min(60vw,800px,96dvh - 58px); max-height:none }
 .paging { justify-content:center; gap:clamp(10px,2vw,22px); height:76px; font-size:.92rem }
 .paging>.circle:last-of-type { order:1 }
 .thumbs { display:flex; gap:7px; align-items:center }
@@ -361,7 +357,7 @@ dialog:not([data-view=gallery]) .paging { display:none }
   .highlight::before { background:linear-gradient(#15192703,#161927 250px),
     radial-gradient(ellipse 75% 205px at 70% 20px,#ae7fd799,transparent),
     radial-gradient(ellipse 74% 146px at 33% 154px,#ff905f8f,transparent),
-    linear-gradient(#2c114acf,#191431cf),url(./deep-dive/art/hafen.webp) top center / 600px auto }
+    linear-gradient(#2c114acf,#191431cf),url(./media/katzenhai/hafen.webp) top center / 600px auto }
   .update-art { grid-area:1/1; padding:12px 15px 0 }
   .update-art div { width:min(100%,430px) }
   .update-art span { padding:9px 14px; font-size:.81rem }
@@ -371,10 +367,10 @@ dialog:not([data-view=gallery]) .paging { display:none }
   .highlight p,.highlight ul { font-size:.92rem }
   .privacy { gap:10px 15px }
   .privacy span { flex-basis:100% }
-  dialog:is([data-view=game],[data-view=app],[data-view=arena]) {
+  dialog[data-view=app] {
     max-height:100dvh; width:100%; height:100dvh; border-radius:0; border:none;
   }
-  .screen iframe,[data-view=game] iframe { height:calc(100dvh - 56px); max-height:none }
+  .screen iframe { height:calc(100dvh - 56px); max-height:none }
 }
 @media (max-width:600px) {
   .grid { grid-template-columns:1fr; gap:23px }
@@ -414,10 +410,9 @@ dialog:not([data-view=gallery]) .paging { display:none }
   .copy { padding-inline:15px }
 }
 @media (max-height:520px) {
-  dialog:is([data-view=app],[data-view=game],[data-view=arena]) { height:100dvh; max-height:100dvh; border:none }
-  dialog[data-view=arena] { width:100%; border-radius:0 }
+  dialog[data-view=app] { height:100dvh; max-height:100dvh; border:none }
   .bar { height:42px }
-  .screen iframe,[data-view=game] iframe { height:calc(100dvh - 42px); max-height:none }
+  .screen iframe { height:calc(100dvh - 42px); max-height:none }
 }
 @media (prefers-reduced-motion:reduce) {
   :root { scroll-behavior:auto }

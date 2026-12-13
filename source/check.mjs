@@ -24,10 +24,13 @@ for (const [i,file] of pages.entries()) {
   assert.ok(page.includes(`<html lang="${lang}">`));
   assert.doesNotMatch(page,/undefined|\[object Object\]/);
   assert.equal(page.match(/rel="alternate"/g).length,languages.length);
-  for (const [view,folder] of [['game','deep-dive'],['arena','arena'],['app','purerecord']]) {
-    const links = [...page.matchAll(new RegExp(`data-preview="${view}"[^>]+href="([^"]+)"`, 'g'))];
-    assert.equal(links.length,2,`${file} must link to ${folder} in both the feature and card`);
-    for (const [,url] of links) assert.equal(url,`${lang === 'de' ? './' : '../'}${folder}/index.html?lang=${lang}`);
+  assert.doesNotMatch(page,/data-preview="(?:game|arena)"|\/(arena|deep-dive)\//);
+  const previews=[...page.matchAll(/data-preview="app"[^>]+href="([^"]+)"/g)];
+  assert.equal(previews.length,2);
+  for (const [,url] of previews) assert.equal(url,`${lang === 'de' ? './' : '../'}purerecord/index.html?lang=${lang}`);
+  for (const [id,clip] of [['katzenhai','katzenhai-0.1.20'],['drone-harvest','drone-harvest']]) {
+    assert.equal(page.split('data-release="'+id+'"').length,3);
+    assert.equal(page.split('/media/'+clip+'.mp4"').length,3);
   }
   const copy = JSON.parse(read('source/'+lang+'.json'));
   for (const update of updates) {
@@ -52,7 +55,7 @@ for (const [i,file] of pages.entries()) {
 for (const file of [...pages,'deep-dive/index.html','arena/index.html','purerecord/index.html']) {
   for(const [,ref] of read(file).matchAll(/(?:href|src)="([^"]+)"/g)) checkFile(ref,file);
 }
-for (const file of ['style.css','deep-dive/dive.css','arena/arena.css','purerecord/preview.css']) {
+for (const file of ['style.css','purerecord/preview.css']) {
   for(const [,ref] of read(file).matchAll(/url\(["']?([^)"']+)/g)) checkFile(ref,file);
 }
 console.log(`Checked ${pages.length} languages and ${checked.size} local files.`);

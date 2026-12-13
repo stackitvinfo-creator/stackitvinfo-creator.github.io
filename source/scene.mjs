@@ -1,4 +1,4 @@
-const art = '/deep-dive/art/';
+const art = '/media/katzenhai/';
 function layer(name, x, y, width, height, attr = '') {
   return `<image href="${art}${name}.webp" x="${x}" y="${y}" width="${width}" height="${height}" preserveAspectRatio="none" ${attr}/>`;
 }

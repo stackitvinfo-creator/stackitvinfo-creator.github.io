@@ -2,7 +2,7 @@
   const find = selector => document.querySelector(selector);
   const all = selector => Array.from(document.querySelectorAll(selector));
 
-  // The same release targets are used here and at the end of both games.
+  // Keep the hero, catalogue and app preview in sync with releases.js.
   for (const link of all('[data-release]')) {
     const target = window.releases?.[link.dataset.release];
     if (!target) continue;

@@ -2,73 +2,15 @@
 <html lang="de">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#071521">
-  <title>Drone Harvest · Arena | MK Forge Games</title>
-  <link rel="icon" href="art/drone.webp">
-  <link rel="stylesheet" href="arena.css">
-  <script defer src="../releases.js"></script>
-  <script defer src="languages.js"></script>
-  <script defer src="run.js"></script>
-  <script defer src="draw.js"></script>
-  <script defer src="arena.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Drone Harvest · MK Forge Games</title>
+  <script>
+    const lang = new URLSearchParams(location.search).get('lang');
+    const page = ['en','fr','it','pl','ru'].includes(lang) ? '../'+lang+'/' : '../';
+    location.replace(page+'index.html#drone-harvest');
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=../index.html#drone-harvest"></noscript>
 </head>
-<body>
-  <main id="arena" data-mode="intro">
-    <canvas id="field" aria-label="Drone Harvest · Arena" tabindex="-1" aria-describedby="hint"></canvas>
-    <div id="hud" hidden>
-      <div id="stats">
-        <b id="level"></b><span><img src="ui/xp.webp" alt=""> <b id="xp"></b></span>
-        <div class="track"><i id="progress"></i></div>
-        <div id="perks"></div>
-      </div>
-      <div id="status">
-        <strong id="wave"></strong><small id="count"></small>
-        <div id="enemy" hidden><div id="boss"></div><div class="track"><i id="bossLife"></i></div></div>
-      </div>
-      <div id="notice"></div>
-      <div id="vitals">
-        <div class="track hp"><i id="hp"></i><b id="health"></b></div>
-        <div class="track"><i id="fuel"></i></div>
-        <div id="slots"></div>
-      </div>
-      <div id="stick" aria-hidden="true"><i></i></div>
-      <button id="special" class="ability"><img src="ui/laser.webp" alt=""><b></b><kbd>Q</kbd></button>
-      <button id="jet" class="ability"><img src="ui/jet.webp" alt=""><kbd>Space</kbd></button>
-    </div>
-    <section id="cover">
-      <div id="splash"><img src="../media/drone-harvest-logo.webp" alt="Drone Harvest"></div>
-      <div id="intro">
-        <div id="tag" class="tag"></div>
-        <h1 id="goal"></h1>
-        <p id="description"></p>
-        <div class="tip"><img src="ui/jet.webp" alt=""><span id="hint"></span></div>
-        <button id="start" class="action" disabled>…</button>
-      </div>
-    </section>
-    <section id="overlay" hidden>
-      <div id="panel" aria-live="polite">
-        <div class="tag" id="category"></div>
-        <h2 id="heading"></h2>
-        <p id="detail"></p>
-        <div id="cards"></div>
-        <h3 id="more" hidden></h3>
-        <a id="test" class="action" target="_blank" rel="noopener" hidden></a>
-        <button id="continue" class="action"></button>
-      </div>
-    </section>
-    <a id="back" class="round" href="../index.html#drone-harvest" hidden>
-      <svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg>
-    </a>
-    <div id="tools">
-      <button id="sound" class="round" aria-pressed="true">
-        <svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="on" d="M15.5 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/><path class="off" d="m16 9 6 6m0-6-6 6"/></svg>
-      </button>
-      <button id="pause" class="round" hidden>
-        <svg viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></svg>
-      </button>
-    </div>
-    <noscript>Bitte aktiviere JavaScript, um die Arena zu spielen.</noscript>
-  </main>
-</body>
+<body><a href="../index.html#drone-harvest">Drone Harvest · MK Forge Games</a></body>
 </html>

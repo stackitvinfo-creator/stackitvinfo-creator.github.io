@@ -27,28 +27,23 @@ function render(lang, t) {
     phones
   ];
   const covers=[
-    `<span class="ocean"><img class="fish" src="/deep-dive/art/goldfisch.webp" alt=""><img class="lamp" src="/deep-dive/art/lampi-an-froh.webp" alt=""><img class="small-fish" src="/deep-dive/art/streifling.webp" alt=""></span>`,
+    `<span class="ocean"><img class="fish" src="/media/katzenhai/goldfisch.webp" alt=""><img class="lamp" src="/media/katzenhai/lampi-an-froh.webp" alt=""><img class="small-fish" src="/media/katzenhai/streifling.webp" alt=""></span>`,
     '<img class="steppe" src="/media/drone-harvest-steppe.webp" alt="" width="1600" height="534">',
     phones + mark
   ];
   const titles=['Katzenhai','<img src="/media/drone-harvest-logo.webp" loading="lazy" alt="Drone Harvest">',mark+'PureRecord'];
-  const previews=[
-    ['game', 'deep-dive', 'Katzenhai · Deep Dive', t.play],
-    ['arena', 'arena', 'Drone Harvest · Arena', t.playArena],
-    ['app', 'purerecord', 'PureRecord', t.preview]
-  ];
   function release(i,cls=''){
     const target=globalThis.releases[ids[i]];
     return `<a class="release ${cls}" href="${target.url}" target="_blank" rel="noopener" data-release="${ids[i]}"><span>${target.store?t.store:t.test}</span>${icon('external')}</a>`;
   }
-  function preview(i, cls) {
-    const [view, folder, title, label] = previews[i];
-    return `<a class="${cls}" data-preview="${view}" data-title="${title}" href="${root}${folder}/index.html?lang=${lang}">${icon(i===2?'apps':'play')}${label}</a>`;
+  function primary(i, cls) {
+    if (i !== 2) return trailer(i,cls);
+    return `<a class="${cls}" data-preview="app" data-title="PureRecord" href="${root}purerecord/index.html?lang=${lang}">${icon('apps')}${t.preview}</a>`;
   }
   function trailer(i,cls) {
     const label=i===2?t.editor:t.video;
     const file=i===0?'katzenhai-0.1.20':ids[i];
-    return `<a class="${cls}" data-video data-title="${names[i]} · ${i===2?t.editor:'Trailer'}" href="/media/${file}.mp4">${icon('film')}${label}</a>`;
+    return `<a class="${cls}" data-video data-title="${names[i]} · ${i===2?t.editor:'Trailer'}" href="/media/${file}.mp4">${icon(i===2?'film':'play')}${label}</a>`;
   }
   function gallery(i,cls) {
     return `<a class="${cls}" href="${pictures[i][0]}" data-gallery="${ids[i]}" aria-label="${names[i]} · ${t.gallery}">${icon('gallery')}${t.gallery}</a>`;
@@ -60,10 +55,10 @@ function render(lang, t) {
     <article class="slide ${id}" aria-label="${names[i]}"${i?' hidden':''}>
       <div class="scene">${visual[i]}</div>
       <div class="wrap pitch">
-        <p class="kicker">${icon(i===2?'apps':'games')}${genre[i]}<span></span>${i===2?'Android':t.browser}</p>
+        <p class="kicker">${icon(i===2?'apps':'games')}${genre[i]}<span></span>Android</p>
         <h2>${titles[i]}</h2>
         <p class="intro">${intro[i]}</p>
-        <div class="actions">${preview(i,'btn primary')}${trailer(i,'btn secondary')}</div>
+        <div class="actions">${primary(i,'btn primary')}${i===2?trailer(i,'btn secondary'):release(i,'btn secondary')}</div>
       </div>
     </article>`).join('');
   const cards = ids.map((id,i)=>`
@@ -75,7 +70,7 @@ function render(lang, t) {
         <div class="copy">
           <h3>${names[i]}</h3>
           <p>${genre[i]} · Android</p>
-          <div class="links">${preview(i,'play-link')}${release(i)}</div>
+          <div class="links">${primary(i,'play-link')}${release(i)}</div>
         </div>
       </article>`).join('');
   const news = updates.map(update => {
@@ -129,8 +124,8 @@ function render(lang, t) {
   <meta property="og:title" content="MK Forge Games">
   <meta property="og:description" content="${t.meta}">
   <meta property="og:image" content="${base}/media/katzenhai-2.webp">
-  <link rel="icon" href="/deep-dive/art/lampi-an-froh.webp">
-  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" href="/media/katzenhai/lampi-an-froh.webp">
+  <link rel="stylesheet" href="/style.css?v=2">
   <script defer src="/releases.js"></script>
   <script defer src="/site.js"></script>
 </head>
@@ -209,6 +204,6 @@ for(const locale of Object.keys(locales)){
   // Keep the published pages usable from a local checkout, even without a web server.
   const root = locale === 'de' ? './' : '../';
   const html = render(locale,content)
-    .replace(/([" ])\/(?=media\/|deep-dive\/|purerecord\/|fonts\/|style\.css|site\.js|releases\.js)/g, '$1'+root);
+    .replace(/([" ])\/(?=media\/|purerecord\/|fonts\/|style\.css|site\.js|releases\.js)/g, '$1'+root);
   writeFileSync(new URL(`..${path(locale)}index.html`, import.meta.url), html);
 }
